@@ -1,0 +1,34 @@
+{
+  "files": [
+    {
+      "path": "status_four_set_membership.csv",
+      "bytes": 2152,
+      "sha256": "d088aaa5f06973a1ab0b71fa6eb642ada9b25d86ee73433042578c983fd6e7ab"
+    },
+    {
+      "path": "status_pathway_scatter.csv",
+      "bytes": 8543,
+      "sha256": "277eb118dc0c82451f9300974c77c63e0799e4441c18e548e72728246df3c543"
+    },
+    {
+      "path": "status_pathway_enrichment.csv",
+      "bytes": 4403,
+      "sha256": "88c720064af1ff7131d9924dcecfdde02dbb598e82edc567813d718e53783e4b"
+    },
+    {
+      "path": "status_lcms_scknife_coverage.csv",
+      "bytes": 5795,
+      "sha256": "e1fbafc0bc5c2ad9607f7917d601be9c3eef9a1e3c73983bbb59017635081ca2"
+    },
+    {
+      "path": "carnitine_activity_umap.csv.gz",
+      "bytes": 2224243,
+      "sha256": "6df6b62424a9776366958b34f3804a5b20280b3179659342d393deb3398b4395"
+    }
+  ],
+  "cell_annotation": {
+    "name": "Wu SingleR major, matching Figure 4",
+    "source": "all_cell_predictions.csv.gz",
+    "sha256": "ef93e88ff7b9a18bd73556460623b65c5a3f10c40056ec32aecef48e3d16d0be"
+  }
+}

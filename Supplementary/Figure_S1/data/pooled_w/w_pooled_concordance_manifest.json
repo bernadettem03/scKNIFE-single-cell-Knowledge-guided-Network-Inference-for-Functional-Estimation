@@ -1,0 +1,89 @@
+{
+  "created_utc": "2026-08-31T17:21:37.093392+00:00",
+  "analysis": "Cross-dataset linear CKA and within-dataset factor diagnostics",
+  "interpretation": "Concordant cross-cohort W-space structure with limited within-cohort factor redundancy",
+  "datasets": [
+    "Bassez_A",
+    "Bassez_B",
+    "Shiao",
+    "Wu"
+  ],
+  "n_nodes": 22951,
+  "node_order_validated": true,
+  "node_names_sha256": "817a3d6afe44e8adb0b6e6c11594687de1adb1e43b3c8fac726f51d7f7ce8be3",
+  "normalization": "Column z-score; divide by sqrt(n_factors); row L2 normalize; column-center for CKA",
+  "seed": 42,
+  "renderer": "matplotlib fallback; cnsplots unavailable under Python 3.9",
+  "python": "3.9.21",
+  "numpy": "1.26.4",
+  "pandas": "2.2.3",
+  "matplotlib": "3.9.2",
+  "diagnostics": {
+    "Bassez_A": {
+      "n_nodes": 22951,
+      "n_factors": 40,
+      "effective_rank": 22.21162040736667,
+      "effective_rank_fraction": 0.5552905101841668,
+      "median_abs_factor_correlation": 0.16746129892847406,
+      "p95_abs_factor_correlation": 0.46697013786291364,
+      "max_abs_factor_correlation": 0.8438063168265056,
+      "condition_number": 10.233770761391815
+    },
+    "Bassez_B": {
+      "n_nodes": 22951,
+      "n_factors": 40,
+      "effective_rank": 22.900131546910583,
+      "effective_rank_fraction": 0.5725032886727646,
+      "median_abs_factor_correlation": 0.14847906043473316,
+      "p95_abs_factor_correlation": 0.4664700501353681,
+      "max_abs_factor_correlation": 0.8079759637932621,
+      "condition_number": 8.903584478150572
+    },
+    "Shiao": {
+      "n_nodes": 22951,
+      "n_factors": 80,
+      "effective_rank": 56.799289132599824,
+      "effective_rank_fraction": 0.7099911141574978,
+      "median_abs_factor_correlation": 0.033820213382277135,
+      "p95_abs_factor_correlation": 0.28336152736515885,
+      "max_abs_factor_correlation": 0.7374513073135892,
+      "condition_number": 7.353243797243804
+    },
+    "Wu": {
+      "n_nodes": 22951,
+      "n_factors": 30,
+      "effective_rank": 15.776315694564655,
+      "effective_rank_fraction": 0.5258771898188218,
+      "median_abs_factor_correlation": 0.23851689851193322,
+      "p95_abs_factor_correlation": 0.5514667691821911,
+      "max_abs_factor_correlation": 0.7787086024066855,
+      "condition_number": 7.867560386411143
+    }
+  },
+  "cka_matrix": {
+    "Bassez_A": {
+      "Bassez_A": 1.0,
+      "Bassez_B": 0.8954232627655824,
+      "Shiao": 0.6691250955884085,
+      "Wu": 0.8255330753348376
+    },
+    "Bassez_B": {
+      "Bassez_A": 0.8954232627655824,
+      "Bassez_B": 1.0,
+      "Shiao": 0.6906767941482703,
+      "Wu": 0.8072538198186981
+    },
+    "Shiao": {
+      "Bassez_A": 0.6691250955884085,
+      "Bassez_B": 0.6906767941482703,
+      "Shiao": 1.0,
+      "Wu": 0.7188202325947323
+    },
+    "Wu": {
+      "Bassez_A": 0.8255330753348376,
+      "Bassez_B": 0.8072538198186981,
+      "Shiao": 0.7188202325947323,
+      "Wu": 1.0
+    }
+  }
+}
