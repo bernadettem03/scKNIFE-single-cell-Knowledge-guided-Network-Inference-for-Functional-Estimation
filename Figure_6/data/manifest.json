@@ -232,8 +232,8 @@
     },
     {
       "path": "status_pathway_enrichment.csv",
-      "bytes": 4403,
-      "sha256": "88c720064af1ff7131d9924dcecfdde02dbb598e82edc567813d718e53783e4b"
+      "bytes": 4406,
+      "sha256": "abcd4053382c4a7eb9338f15d57bf4147123395e20440bcd7c6711b050795e31"
     },
     {
       "path": "status_pathway_scatter.csv",
@@ -272,18 +272,18 @@
     },
     {
       "path": "surgery_pathway_enrichment.csv",
-      "bytes": 2613,
-      "sha256": "e70b3be89081d12b36dd49a7245ac3b7811cade2591a3dca64dc0e7533e56786"
+      "bytes": 3334,
+      "sha256": "5004d9d01ffa94add0683d6baaf96910912596da7452e06ea3cde4adb9a6b367"
     },
     {
       "path": "surgery_pathway_scatter.csv",
-      "bytes": 5215,
-      "sha256": "57fbebf841145e687c2f1ba102cfcbdf47897d2cc625ae4b17a0db6c30ddc6bb"
+      "bytes": 6172,
+      "sha256": "3cfb7c9d12897bdfe2835abefdfb38ccf2cee00b38cbec74db44a1cc8098f10c"
     },
     {
       "path": "treatment_four_set_membership.csv",
-      "bytes": 1265,
-      "sha256": "55b441188aa56b3776bd7a648eecbd717616c5410d2e49c939e505dc3531697e"
+      "bytes": 1607,
+      "sha256": "096384a111ccf39dd358deb4af5552b8393aba2828a6173fe80f67f99406233c"
     },
     {
       "path": "two_angle_feature_changes.csv",

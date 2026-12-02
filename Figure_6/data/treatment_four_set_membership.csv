@@ -1,14 +1,18 @@
 candidate_pathway,mapped_to_humangem,human_gem_pathway
 3-Chloroacrylic acid degradation,False,
 Alanine and Aspartate Metabolism,True,Alanine_aspartate_and_glutamate_metabolism
+Aminosugars metabolism,True,Amino_sugar_and_nucleotide_sugar_metabolism
 Arginine and Proline Metabolism,True,Arginine_and_proline_metabolism
 Aspartate and asparagine metabolism,True,Alanine_aspartate_and_glutamate_metabolism
 Biopterin metabolism,True,Biopterin_metabolism
 Glutathione Metabolism,True,Glutathione_metabolism
+Glycerophospholipid metabolism,True,Glycerophospholipid_metabolism
 "Glycine, serine, alanine and threonine metabolism",True,Glycine_serine_and_threonine_metabolism
 Glycolysis and Gluconeogenesis,True,Glycolysis_Gluconeogenesis
 Hexose phosphorylation,True,Glycolysis_Gluconeogenesis
 Histidine metabolism,False,
+Lipoate metabolism,True,Lipoic_acid_metabolism
+Lysine metabolism,True,Lysine_metabolism
 Methionine and cysteine metabolism,True,Cysteine_and_methionine_metabolism
 Purine metabolism,True,Purine_metabolism
 Pyrimidine metabolism,True,Pyrimidine_metabolism
@@ -19,4 +23,6 @@ Ubiquinone Biosynthesis,True,Ubiquinone_synthesis
 Urea cycle/amino group metabolism,True,Arginine_and_proline_metabolism
 Vitamin A (retinol) metabolism,True,Vitamin_A_metabolism
 Vitamin B1 (thiamin) metabolism,False,
+Vitamin B6 (pyridoxine) metabolism,True,Vitamin_B6_metabolism
+Vitamin H (biotin) metabolism,True,Biotin_metabolism
 Xenobiotics metabolism,True,Xenobiotics_metabolism
