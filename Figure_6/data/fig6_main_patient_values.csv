@@ -1,11 +1,11 @@
 panel,pathway,celltype,node,PatientID,patient_display,biopsy_median,surgery_median,delta_surgery_minus_biopsy,biopsy_cells,surgery_cells
-D,Selenoamino acid metabolism,Myeloid,selenocystathionine,P1,P1,0.37224969267845154,0.3216577470302582,-0.05059194564819336,573,867
-D,Selenoamino acid metabolism,Myeloid,selenocystathionine,P2,P2,0.3642471432685852,0.3405914604663849,-0.023655682802200317,452,167
-D,Selenoamino acid metabolism,Myeloid,selenocystathionine,P3,P3,0.24770475924015045,0.2648472189903259,0.017142459750175476,25,152
-D,Selenoamino acid metabolism,Myeloid,selenocystathionine,P4,P4,0.46779149770736694,0.16247420012950897,-0.3053172826766968,2012,125
-D,Selenoamino acid metabolism,Myeloid,selenocystathionine,P5,P5,0.24389180541038513,0.20431579649448395,-0.039576008915901184,228,117
-D,Selenoamino acid metabolism,Myeloid,selenocystathionine,P6,P6,0.28715723752975464,0.13123102486133575,-0.15592621266841888,418,498
-D,Selenoamino acid metabolism,Myeloid,selenocystathionine,P7,P7,0.26909106969833374,0.18962319195270538,-0.07946787774562836,371,9
+D,Selenoamino acid metabolism,Myeloid,se_adenosyl_L_selenohomocysteine,P1,P1,0.5588003993034363,0.5655748844146729,0.006774485111236572,573,867
+D,Selenoamino acid metabolism,Myeloid,se_adenosyl_L_selenohomocysteine,P2,P2,0.6564720869064331,0.6117892265319824,-0.044682860374450684,452,167
+D,Selenoamino acid metabolism,Myeloid,se_adenosyl_L_selenohomocysteine,P3,P3,0.4737653434276581,0.464943528175354,-0.008821815252304077,25,152
+D,Selenoamino acid metabolism,Myeloid,se_adenosyl_L_selenohomocysteine,P4,P4,0.7385753989219666,0.2795543074607849,-0.45902109146118164,2012,125
+D,Selenoamino acid metabolism,Myeloid,se_adenosyl_L_selenohomocysteine,P5,P5,0.42594122886657715,0.3933069705963135,-0.03263425827026367,228,117
+D,Selenoamino acid metabolism,Myeloid,se_adenosyl_L_selenohomocysteine,P6,P6,0.39219072461128235,0.22517850995063782,-0.16701221466064453,418,498
+D,Selenoamino acid metabolism,Myeloid,se_adenosyl_L_selenohomocysteine,P7,P7,0.5273331999778748,0.2970329523086548,-0.23030024766921997,371,9
 E,Purine metabolism,Myeloid,adenine,P1,P1,0.3126266896724701,0.3124813437461853,-0.00014534592628479004,573,867
 E,Purine metabolism,Myeloid,adenine,P2,P2,0.35080498456954956,0.3215658366680145,-0.029239147901535034,452,167
 E,Purine metabolism,Myeloid,adenine,P3,P3,0.2536771893501282,0.2389417588710785,-0.014735430479049683,25,152

@@ -1,5 +1,5 @@
 panel,pathway,celltype,node,label,patients,patients_lower_at_surgery,median_paired_delta,paired_wilcoxon_two_sided_unadjusted_p,six_patient_lower_at_surgery,six_patient_exact_two_sided_p,pathway_screen_BH_q,global_node_cell_BH_q,graph_link
-D,Selenoamino acid metabolism,Myeloid,selenocystathionine,Selenocystathionine,7,6,-0.05059194564819336,0.03125,5,0.0625,,,biochemical context
+D,Selenoamino acid metabolism,Myeloid,se_adenosyl_L_selenohomocysteine,Se-adenosyl-L-selenohomocysteine,7,6,-0.044682860374450684,0.03125,5,0.0625,,,biochemical context
 E,Purine metabolism,Myeloid,adenine,Adenine,7,7,-0.04770992696285248,0.015625,6,0.03125,0.1875,0.17573221757322174,shared Human-GEM reaction
 E,Purine metabolism,Myeloid,guanine,Guanine,7,6,-0.06445446610450745,0.03125,5,0.0625,0.1875,0.17573221757322174,shared Human-GEM reaction
 E,Purine metabolism,Myeloid,deoxyinosine,Deoxyinosine,7,6,-0.0391823947429657,0.046875,5,0.09375,0.2540322580645161,0.24045801526717558,shared Human-GEM reaction

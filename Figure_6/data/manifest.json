@@ -62,13 +62,13 @@
     },
     {
       "path": "fig6_main_patient_stats.csv",
-      "bytes": 1579,
-      "sha256": "382d3b0bce3cda566b7152434cabd55a2d750a6de37cd0bfa4ed01c3ffc4d60b"
+      "bytes": 1606,
+      "sha256": "d46c2302e9e50e4335b45037556eceb20ff82a8ac8ff8607541c8737baef9e5b"
     },
     {
       "path": "fig6_main_patient_values.csv",
-      "bytes": 7181,
-      "sha256": "75fc20c77feda57f4a32f3c243ddc16134cb4add3f7a34be551bd9ea7630cf11"
+      "bytes": 7265,
+      "sha256": "8dfde3519273a70031cc978016443d5a96e69310949dd8d30d8599c21444489d"
     },
     {
       "path": "lcms_node_pathway_membership.csv",
@@ -107,13 +107,13 @@
     },
     {
       "path": "lipid_trajectory_patient_values.csv",
-      "bytes": 2107,
-      "sha256": "4fc040156aee7b558efbe29d4abd689a7f0701e662605fd63bef3388cb3085a9"
+      "bytes": 2125,
+      "sha256": "e9f564bd5818d324dc286eb6308563d29cca54f3b914bb60153b071fd91c8c97"
     },
     {
       "path": "lipid_trajectory_summary.csv",
-      "bytes": 968,
-      "sha256": "1b3c70e11160fe351da6528f246e03e908ebde9dc225263710f95d9f85a27b53"
+      "bytes": 962,
+      "sha256": "2b57481832d3e32e6b99ad83757d92236ce621a10aeae8429bcabaa8e167855e"
     },
     {
       "path": "meia_vs_scknife_entity_correlations.csv",
@@ -147,8 +147,8 @@
     },
     {
       "path": "p3_lipid_cell_scores.csv.gz",
-      "bytes": 152027,
-      "sha256": "742ea9b4c5ce9af8b1b80fc638f2bd97555a50c0249f6c2b645fc40bfd7ae145"
+      "bytes": 90600,
+      "sha256": "6658f820c5a6fdf97da13293e07e8a72f2b6fe3222ca3b5db625674bfac55aa5"
     },
     {
       "path": "patient_bridge_manifest.json",
@@ -224,6 +224,11 @@
       "path": "robust_tier3_trajectory_values.csv.gz",
       "bytes": 68905,
       "sha256": "6aefd054a4635613205461f3ccb3d1510dd3b41ac9d194cff613f39e57dd83b6"
+    },
+    {
+      "path": "seah_tissue_patient_values.csv",
+      "bytes": 1407,
+      "sha256": "86e4eceb834b0521b88678ed551cdac4ba5599d6068d41552c677fef77e891fc"
     },
     {
       "path": "status_four_set_membership.csv",
