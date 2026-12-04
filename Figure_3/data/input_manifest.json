@@ -148,5 +148,30 @@
     "bytes": 5269,
     "sha256": "22fe59317c487965dc8888e8c8dca1b27a2cbf82d0e70d3b686d58b506f9f460",
     "role": "patient-level GO methods, eligibility, redundancy filter, and provenance"
+  },
+  "fig3_g_bcell_help_patient_deltas.csv": {
+    "bytes": 8018,
+    "sha256": "080e395ee48f969432249d205e684bab258eda6b349c7c784e942dcc49f7b925",
+    "source": "Supplementary/Figure_S3/intermediate_rerun bassez_go_patient_deltas.parquet + bassez_go_patient_interaction_results.csv.gz (B cells, 4 GO programs)"
+  },
+  "fig3_g_bcell_cell_counts.csv": {
+    "bytes": 662,
+    "sha256": "9f9f0c75c7e979381ab945baea608b1e2ad53055695eb6359fd110f30a2434a5",
+    "source": "scKNIFE_results_bassez_{A,B}.h5ad obs (cellType == B_cell; Pre/On; E/NE); eligible = >=20 B cells at both timepoints"
+  },
+  "fig3_g_bcell_task_patient_deltas.csv": {
+    "bytes": 9352,
+    "sha256": "91644480bd0adca88b997c2bdc0feffafe0e372102f156b798b2cffe90692ef8",
+    "source": "Method 5 task scores (figure3_extended_baseline_tasks.extract_patient_task_scores) for Bassez A B cells, Pre and On, >=20 cells/timepoint; screen statistics from intermediate/data/Figure_3_v9/bassez_A_longitudinal_full_screen.csv"
+  },
+  "fig3_h_bcell_help_metabolism.csv": {
+    "bytes": 510,
+    "sha256": "5edd2f040f079e6455744531fe661251d74227e574f451145eafac9c0071dcbd",
+    "source": "Method 5 task scores (figure3_extended_baseline_tasks.extract_patient_task_scores) for Bassez A B cells, Pre and On, >=20 cells/timepoint; screen statistics from intermediate/data/Figure_3_v9/bassez_A_longitudinal_full_screen.csv"
+  },
+  "fig3_bcell_task_coupling_summary.csv": {
+    "bytes": 32093,
+    "sha256": "779a49235b2946f1ade8e03ec5d5fa21f34b6e13261ecd081b453a9a83dd806c",
+    "source": "Method 5 task scores (figure3_extended_baseline_tasks.extract_patient_task_scores) for Bassez A B cells, Pre and On, >=20 cells/timepoint; screen statistics from intermediate/data/Figure_3_v9/bassez_A_longitudinal_full_screen.csv"
   }
 }

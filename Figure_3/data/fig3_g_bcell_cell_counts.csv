@@ -1,0 +1,19 @@
+cohort,patient,status,n_b_cells_pre,n_b_cells_on,eligible
+Bassez A,BIOKEY_10,E,148,693,True
+Bassez A,BIOKEY_11,E,108,279,True
+Bassez A,BIOKEY_15,E,418,547,True
+Bassez A,BIOKEY_16,E,565,467,True
+Bassez A,BIOKEY_31,E,43,217,True
+Bassez A,BIOKEY_14,NE,726,151,True
+Bassez A,BIOKEY_19,NE,405,312,True
+Bassez A,BIOKEY_2,NE,177,569,True
+Bassez A,BIOKEY_25,NE,7,72,False
+Bassez A,BIOKEY_26,NE,3,2,False
+Bassez A,BIOKEY_8,NE,15,50,False
+Bassez A,BIOKEY_9,NE,277,122,True
+Bassez B,BIOKEY_33,E,468,154,True
+Bassez B,BIOKEY_35,E,536,105,True
+Bassez B,BIOKEY_36,E,21,219,True
+Bassez B,BIOKEY_34,NE,1,4,False
+Bassez B,BIOKEY_39,NE,3,16,False
+Bassez B,BIOKEY_41,NE,11,7,False

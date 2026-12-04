@@ -1,0 +1,49 @@
+cohort,patient,status,program,go_term,n_cells_pre,n_cells_on,delta_log2_on_minus_pre,global_bh_q,limma_interaction_log2_ne_minus_e
+Bassez A,BIOKEY_10,E,CD4+ T-cell activation,"positive regulation of CD4-positive, alpha-beta T cell activation (GO:2000516)",148,693,1.0145963472337358,0.0165964183006373,-1.26171455713079
+Bassez A,BIOKEY_11,E,CD4+ T-cell activation,"positive regulation of CD4-positive, alpha-beta T cell activation (GO:2000516)",108,279,0.17748786125489224,0.0165964183006373,-1.26171455713079
+Bassez A,BIOKEY_15,E,CD4+ T-cell activation,"positive regulation of CD4-positive, alpha-beta T cell activation (GO:2000516)",418,547,1.6637833762410934,0.0165964183006373,-1.26171455713079
+Bassez A,BIOKEY_16,E,CD4+ T-cell activation,"positive regulation of CD4-positive, alpha-beta T cell activation (GO:2000516)",565,467,1.5979997590360928,0.0165964183006373,-1.26171455713079
+Bassez A,BIOKEY_31,E,CD4+ T-cell activation,"positive regulation of CD4-positive, alpha-beta T cell activation (GO:2000516)",43,217,0.7210201394151567,0.0165964183006373,-1.26171455713079
+Bassez A,BIOKEY_14,NE,CD4+ T-cell activation,"positive regulation of CD4-positive, alpha-beta T cell activation (GO:2000516)",726,151,-0.0273180083883785,0.0165964183006373,-1.26171455713079
+Bassez A,BIOKEY_19,NE,CD4+ T-cell activation,"positive regulation of CD4-positive, alpha-beta T cell activation (GO:2000516)",405,312,-0.8264503086529273,0.0165964183006373,-1.26171455713079
+Bassez A,BIOKEY_2,NE,CD4+ T-cell activation,"positive regulation of CD4-positive, alpha-beta T cell activation (GO:2000516)",177,569,-0.10391871888811721,0.0165964183006373,-1.26171455713079
+Bassez A,BIOKEY_9,NE,CD4+ T-cell activation,"positive regulation of CD4-positive, alpha-beta T cell activation (GO:2000516)",277,122,0.050738793951023875,0.0165964183006373,-1.26171455713079
+Bassez B,BIOKEY_33,E,CD4+ T-cell activation,"positive regulation of CD4-positive, alpha-beta T cell activation (GO:2000516)",468,154,-0.5568327672164881,,
+Bassez B,BIOKEY_35,E,CD4+ T-cell activation,"positive regulation of CD4-positive, alpha-beta T cell activation (GO:2000516)",536,105,0.6044999742650731,,
+Bassez B,BIOKEY_36,E,CD4+ T-cell activation,"positive regulation of CD4-positive, alpha-beta T cell activation (GO:2000516)",21,219,2.2587419581841517,,
+Bassez A,BIOKEY_10,E,Immunological synapse formation,immunological synapse formation (GO:0001771),148,693,0.9889847536351013,0.0449683102536665,-1.15772073845912
+Bassez A,BIOKEY_11,E,Immunological synapse formation,immunological synapse formation (GO:0001771),108,279,0.30478933447182044,0.0449683102536665,-1.15772073845912
+Bassez A,BIOKEY_15,E,Immunological synapse formation,immunological synapse formation (GO:0001771),418,547,1.6228273384627925,0.0449683102536665,-1.15772073845912
+Bassez A,BIOKEY_16,E,Immunological synapse formation,immunological synapse formation (GO:0001771),565,467,1.6331506370189448,0.0449683102536665,-1.15772073845912
+Bassez A,BIOKEY_31,E,Immunological synapse formation,immunological synapse formation (GO:0001771),43,217,0.0028453967358800236,0.0449683102536665,-1.15772073845912
+Bassez A,BIOKEY_14,NE,Immunological synapse formation,immunological synapse formation (GO:0001771),726,151,-0.04165425981002542,0.0449683102536665,-1.15772073845912
+Bassez A,BIOKEY_19,NE,Immunological synapse formation,immunological synapse formation (GO:0001771),405,312,-1.0065119431875915,0.0449683102536665,-1.15772073845912
+Bassez A,BIOKEY_2,NE,Immunological synapse formation,immunological synapse formation (GO:0001771),177,569,-0.19038127984994302,0.0449683102536665,-1.15772073845912
+Bassez A,BIOKEY_9,NE,Immunological synapse formation,immunological synapse formation (GO:0001771),277,122,0.24974249727069364,0.0449683102536665,-1.15772073845912
+Bassez B,BIOKEY_33,E,Immunological synapse formation,immunological synapse formation (GO:0001771),468,154,-0.7522511479693992,,
+Bassez B,BIOKEY_35,E,Immunological synapse formation,immunological synapse formation (GO:0001771),536,105,0.9525880192338725,,
+Bassez B,BIOKEY_36,E,Immunological synapse formation,immunological synapse formation (GO:0001771),21,219,1.7011512201303598,,
+Bassez A,BIOKEY_10,E,Memory T-cell differentiation,regulation of memory T cell differentiation (GO:0043380),148,693,0.810928476989174,0.0372976207145298,-1.1953606631058
+Bassez A,BIOKEY_11,E,Memory T-cell differentiation,regulation of memory T cell differentiation (GO:0043380),108,279,0.21738248780193525,0.0372976207145298,-1.1953606631058
+Bassez A,BIOKEY_15,E,Memory T-cell differentiation,regulation of memory T cell differentiation (GO:0043380),418,547,1.5631212661015415,0.0372976207145298,-1.1953606631058
+Bassez A,BIOKEY_16,E,Memory T-cell differentiation,regulation of memory T cell differentiation (GO:0043380),565,467,1.5522333439371834,0.0372976207145298,-1.1953606631058
+Bassez A,BIOKEY_31,E,Memory T-cell differentiation,regulation of memory T cell differentiation (GO:0043380),43,217,0.5589082139472696,0.0372976207145298,-1.1953606631058
+Bassez A,BIOKEY_14,NE,Memory T-cell differentiation,regulation of memory T cell differentiation (GO:0043380),726,151,-0.09834755833623265,0.0372976207145298,-1.1953606631058
+Bassez A,BIOKEY_19,NE,Memory T-cell differentiation,regulation of memory T cell differentiation (GO:0043380),405,312,-0.7586633077394871,0.0372976207145298,-1.1953606631058
+Bassez A,BIOKEY_2,NE,Memory T-cell differentiation,regulation of memory T cell differentiation (GO:0043380),177,569,-0.15844258559690183,0.0372976207145298,-1.1953606631058
+Bassez A,BIOKEY_9,NE,Memory T-cell differentiation,regulation of memory T cell differentiation (GO:0043380),277,122,-0.003930169728894817,0.0372976207145298,-1.1953606631058
+Bassez B,BIOKEY_33,E,Memory T-cell differentiation,regulation of memory T cell differentiation (GO:0043380),468,154,-0.4175969420189041,,
+Bassez B,BIOKEY_35,E,Memory T-cell differentiation,regulation of memory T cell differentiation (GO:0043380),536,105,0.44435918298450516,,
+Bassez B,BIOKEY_36,E,Memory T-cell differentiation,regulation of memory T cell differentiation (GO:0043380),21,219,2.422099068798523,,
+Bassez A,BIOKEY_10,E,T-helper differentiation,regulation of T-helper cell differentiation (GO:0045622),148,693,0.7845582768360843,0.0449683102536665,-1.17187748212728
+Bassez A,BIOKEY_11,E,T-helper differentiation,regulation of T-helper cell differentiation (GO:0045622),108,279,0.05867062055651062,0.0449683102536665,-1.17187748212728
+Bassez A,BIOKEY_15,E,T-helper differentiation,regulation of T-helper cell differentiation (GO:0045622),418,547,1.6843381803289184,0.0449683102536665,-1.17187748212728
+Bassez A,BIOKEY_16,E,T-helper differentiation,regulation of T-helper cell differentiation (GO:0045622),565,467,1.5555017143385652,0.0449683102536665,-1.17187748212728
+Bassez A,BIOKEY_31,E,T-helper differentiation,regulation of T-helper cell differentiation (GO:0045622),43,217,0.6132548452853308,0.0449683102536665,-1.17187748212728
+Bassez A,BIOKEY_14,NE,T-helper differentiation,regulation of T-helper cell differentiation (GO:0045622),726,151,-0.07377399726754241,0.0449683102536665,-1.17187748212728
+Bassez A,BIOKEY_19,NE,T-helper differentiation,regulation of T-helper cell differentiation (GO:0045622),405,312,-0.705911088062088,0.0449683102536665,-1.17187748212728
+Bassez A,BIOKEY_2,NE,T-helper differentiation,regulation of T-helper cell differentiation (GO:0045622),177,569,-0.15675697082483087,0.0449683102536665,-1.17187748212728
+Bassez A,BIOKEY_9,NE,T-helper differentiation,regulation of T-helper cell differentiation (GO:0045622),277,122,0.005991037521687614,0.0449683102536665,-1.17187748212728
+Bassez B,BIOKEY_33,E,T-helper differentiation,regulation of T-helper cell differentiation (GO:0045622),468,154,-0.3651597324809049,,
+Bassez B,BIOKEY_35,E,T-helper differentiation,regulation of T-helper cell differentiation (GO:0045622),536,105,0.4097735709825568,,
+Bassez B,BIOKEY_36,E,T-helper differentiation,regulation of T-helper cell differentiation (GO:0045622),21,219,2.2429366878007837,,
