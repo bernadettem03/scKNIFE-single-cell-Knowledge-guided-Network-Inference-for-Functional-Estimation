@@ -1,5 +1,5 @@
 {
-  "schema_version": "no_match_umap_raster_v3",
+  "schema_version": "no_match_umap_raster_v4",
   "source_mode": "validated_frozen_figure2_bundle",
   "derivation": "Coordinates and labels copied without recomputing PCA, neighbors, Leiden, or UMAP; matplotlib creates raster display assets only.",
   "generator": "generate_umaps_nomatch.py",
@@ -507,6 +507,299 @@
         -9.51534824,
         23.15025724
       ]
+    },
+    "scknife/bassez_c1": {
+      "method": "scknife",
+      "dataset": "bassez_c1",
+      "source_file": "scknife_bassez_c1_umap.csv.gz",
+      "source_sha256": "55eceef834942de552ca1e3204b4ad8bbd7fbad4a1db512919d97820d8ec476c",
+      "assignment_file": "03_benchmarking/01_scknife_runs/bassez_cohort_A/data/celltype/celltype_assignment_method_zscore_celltype.csv",
+      "assignment_sha256": "02e55c52c57ff7c90f5386f300a4772919188e0a6c29b62344146693c7db300a",
+      "assignment_rule": "z-score per cell type across clusters, breast cell types (zscore_celltype)",
+      "cell_count": 82120,
+      "n_clusters": 8,
+      "combined_png": "scknife_bassez_c1_points.png",
+      "combined_png_sha256": "0ba3d757b58e880adbd9c082a39a52f5c9fdccbca2664e419f3344d2736c1cfa",
+      "author_colors": {
+        "B_cell": "#185d8c",
+        "Cancer_cell": "#c7630b",
+        "Endothelial_cell": "#1e7b51",
+        "Fibroblast": "#a71e1f",
+        "Mast_cell": "#8532c5",
+        "Myeloid_cell": "#6d433b",
+        "pDC": "#b15d97",
+        "T_cell": "#8d934c"
+      },
+      "author_order": [
+        "B_cell",
+        "Cancer_cell",
+        "Endothelial_cell",
+        "Fibroblast",
+        "Mast_cell",
+        "Myeloid_cell",
+        "pDC",
+        "T_cell"
+      ],
+      "scknife_colors": {
+        "b cell naive": "#185d8c",
+        "plasma cell": "#8caec6",
+        "epithelial cell": "#c7630b",
+        "epithelial luminal mature": "#e3b185",
+        "endothelial cell": "#1e7b51",
+        "fibroblasts": "#a71e1f",
+        "monocytes": "#6d433b",
+        "t cytotoxic cell": "#8d934c"
+      },
+      "scknife_order": [
+        "b cell naive",
+        "plasma cell",
+        "epithelial cell",
+        "epithelial luminal mature",
+        "endothelial cell",
+        "fibroblasts",
+        "monocytes",
+        "t cytotoxic cell"
+      ],
+      "scknife_label_author_majority": {
+        "b cell naive": "B_cell",
+        "endothelial cell": "Endothelial_cell",
+        "epithelial cell": "Cancer_cell",
+        "epithelial luminal mature": "Cancer_cell",
+        "fibroblasts": "Fibroblast",
+        "monocytes": "Myeloid_cell",
+        "plasma cell": "B_cell",
+        "t cytotoxic cell": "T_cell"
+      },
+      "xlim": [
+        -13.35417568,
+        19.55487368
+      ],
+      "ylim": [
+        -8.312288072,
+        22.379253772
+      ]
+    },
+    "scknife/bassez_c2": {
+      "method": "scknife",
+      "dataset": "bassez_c2",
+      "source_file": "scknife_bassez_c2_umap.csv.gz",
+      "source_sha256": "78d823522c3f4d432d8d93592ae6788d40edc106e12120e5a232fd75c9840367",
+      "assignment_file": "03_benchmarking/01_scknife_runs/bassez_cohort_B/data/celltype/celltype_assignment_method_zscore_celltype.csv",
+      "assignment_sha256": "33d824036256e7be8f489bbf653698b8e962d30488fdf5fcf85a1d93f7ef6bf6",
+      "assignment_rule": "z-score per cell type across clusters, breast cell types (zscore_celltype)",
+      "cell_count": 36721,
+      "n_clusters": 8,
+      "combined_png": "scknife_bassez_c2_points.png",
+      "combined_png_sha256": "04dc5cd979493d700665b963b7d5dee451657352cae60289124ffffc531c2ec3",
+      "author_colors": {
+        "B_cell": "#185d8c",
+        "Cancer_cell": "#c7630b",
+        "Endothelial_cell": "#1e7b51",
+        "Fibroblast": "#a71e1f",
+        "Mast_cell": "#8532c5",
+        "Myeloid_cell": "#6d433b",
+        "pDC": "#b15d97",
+        "T_cell": "#8d934c"
+      },
+      "author_order": [
+        "B_cell",
+        "Cancer_cell",
+        "Endothelial_cell",
+        "Fibroblast",
+        "Mast_cell",
+        "Myeloid_cell",
+        "pDC",
+        "T_cell"
+      ],
+      "scknife_colors": {
+        "plasma cell": "#185d8c",
+        "basal cell": "#c7630b",
+        "epithelial luminal mature": "#e3b185",
+        "endothelial": "#1e7b51",
+        "fibroblasts": "#a71e1f",
+        "myoepithelial cell": "#d38e8f",
+        "myeloid cell": "#6d433b",
+        "gamma delta t cell": "#8d934c"
+      },
+      "scknife_order": [
+        "plasma cell",
+        "basal cell",
+        "epithelial luminal mature",
+        "endothelial",
+        "fibroblasts",
+        "myoepithelial cell",
+        "myeloid cell",
+        "gamma delta t cell"
+      ],
+      "scknife_label_author_majority": {
+        "basal cell": "Cancer_cell",
+        "endothelial": "Endothelial_cell",
+        "epithelial luminal mature": "Cancer_cell",
+        "fibroblasts": "Fibroblast",
+        "gamma delta t cell": "T_cell",
+        "myeloid cell": "Myeloid_cell",
+        "myoepithelial cell": "Fibroblast",
+        "plasma cell": "B_cell"
+      },
+      "xlim": [
+        -8.27486616,
+        20.582927159999997
+      ],
+      "ylim": [
+        -8.396023824,
+        20.170792224
+      ]
+    },
+    "scknife/wu_tnbc": {
+      "method": "scknife",
+      "dataset": "wu_tnbc",
+      "source_file": "scknife_wu_tnbc_umap.csv.gz",
+      "source_sha256": "186bb964166a0e8e270069475cc3a43f1ce6802e07181c2f6e41c93d3b306084",
+      "assignment_file": "03_benchmarking/01_scknife_runs/wu/data/celltype/celltype_assignment_method_zscore_celltype.csv",
+      "assignment_sha256": "69b2a24d2e2174c005232b3ef20cd1ad27819c46e5bef032248d669fb3e544e2",
+      "assignment_rule": "z-score per cell type across clusters, breast cell types (zscore_celltype)",
+      "cell_count": 42512,
+      "n_clusters": 9,
+      "combined_png": "scknife_wu_tnbc_points.png",
+      "combined_png_sha256": "1c3c49e92f65cac90b407dbba260487e30de851fbce62410fb3f3c9faed1e2a3",
+      "author_colors": {
+        "B.cells": "#185d8c",
+        "CAFs": "#c7630b",
+        "Cancer.Epithelial": "#1e7b51",
+        "Endothelial": "#a71e1f",
+        "Myeloid": "#8532c5",
+        "Normal.Epithelial": "#6d433b",
+        "Plasmablasts": "#b15d97",
+        "PVL": "#8d934c",
+        "T.cells": "#1294a1"
+      },
+      "author_order": [
+        "B.cells",
+        "CAFs",
+        "Cancer.Epithelial",
+        "Endothelial",
+        "Myeloid",
+        "Normal.Epithelial",
+        "Plasmablasts",
+        "PVL",
+        "T.cells"
+      ],
+      "scknife_colors": {
+        "cafs": "#c7630b",
+        "myoepithelial cell": "#e3b185",
+        "basal cell": "#1e7b51",
+        "epithelial luminal mature": "#44916e",
+        "epithelial luminal progenitor": "#145236",
+        "mammary epithelial cell": "#8ebda8",
+        "monocytes": "#8532c5",
+        "plasma cell": "#b15d97",
+        "t cytotoxic cell": "#1294a1"
+      },
+      "scknife_order": [
+        "cafs",
+        "myoepithelial cell",
+        "basal cell",
+        "epithelial luminal mature",
+        "epithelial luminal progenitor",
+        "mammary epithelial cell",
+        "monocytes",
+        "plasma cell",
+        "t cytotoxic cell"
+      ],
+      "scknife_label_author_majority": {
+        "basal cell": "Cancer.Epithelial",
+        "cafs": "CAFs",
+        "epithelial luminal mature": "Cancer.Epithelial",
+        "epithelial luminal progenitor": "Cancer.Epithelial",
+        "mammary epithelial cell": "Cancer.Epithelial",
+        "monocytes": "Myeloid",
+        "myoepithelial cell": "CAFs",
+        "plasma cell": "Plasmablasts",
+        "t cytotoxic cell": "T.cells"
+      },
+      "xlim": [
+        -7.075985456,
+        23.798678056
+      ],
+      "ylim": [
+        -14.70795732,
+        21.13822332
+      ]
+    },
+    "scknife/shiao": {
+      "method": "scknife",
+      "dataset": "shiao",
+      "source_file": "scknife_shiao_umap.csv.gz",
+      "source_sha256": "bf1de53e1c2fbdfbeffb782579bde0136a446f90c12e858f76a5f69729946412",
+      "assignment_file": "03_benchmarking/01_scknife_runs/shiao/data/celltype/celltype_assignment_method_zscore_celltype.csv",
+      "assignment_sha256": "89ba64b3266ecff1ebf7245e46c81d52dbf5dc412fb29708b5c1224d09cd3fc1",
+      "assignment_rule": "z-score per cell type across clusters, breast cell types (zscore_celltype)",
+      "cell_count": 262070,
+      "n_clusters": 9,
+      "combined_png": "scknife_shiao_points.png",
+      "combined_png_sha256": "060de1d4e8133e58d99ac58b30acce06f5cb87722d36d2aa3bbbb927d6e599aa",
+      "author_colors": {
+        "Bcell": "#185d8c",
+        "Endothelial": "#c7630b",
+        "Epithelial": "#1e7b51",
+        "Fibroblasts": "#a71e1f",
+        "mastcell": "#8532c5",
+        "myeloid": "#6d433b",
+        "PVL": "#b15d97",
+        "Tcell": "#8d934c"
+      },
+      "author_order": [
+        "Bcell",
+        "Endothelial",
+        "Epithelial",
+        "Fibroblasts",
+        "mastcell",
+        "myeloid",
+        "PVL",
+        "Tcell"
+      ],
+      "scknife_colors": {
+        "b cell naive": "#185d8c",
+        "endothelial cell": "#c7630b",
+        "basal_myoepithelial": "#1e7b51",
+        "epithelial cycling": "#44916e",
+        "epithelial luminal mature": "#145236",
+        "myoepithelial cell": "#8ebda8",
+        "fibroblasts": "#a71e1f",
+        "gamma delta t cell": "#8d934c",
+        "macrophages": "#6d433b"
+      },
+      "scknife_order": [
+        "b cell naive",
+        "endothelial cell",
+        "basal_myoepithelial",
+        "epithelial cycling",
+        "epithelial luminal mature",
+        "myoepithelial cell",
+        "fibroblasts",
+        "macrophages",
+        "gamma delta t cell"
+      ],
+      "scknife_label_author_majority": {
+        "b cell naive": "Bcell",
+        "basal_myoepithelial": "Epithelial",
+        "endothelial cell": "Endothelial",
+        "epithelial cycling": "Epithelial",
+        "epithelial luminal mature": "Epithelial",
+        "fibroblasts": "Fibroblasts",
+        "gamma delta t cell": "Tcell",
+        "macrophages": "myeloid",
+        "myoepithelial cell": "Epithelial"
+      },
+      "xlim": [
+        -9.70383116,
+        23.97178816
+      ],
+      "ylim": [
+        -11.3582212,
+        16.9897322
+      ]
     }
-  }
+  },
+  "scknife_generator": "generate_umaps_scknife.py"
 }
