@@ -1,0 +1,181 @@
+{
+  "sources": {
+    "fig4": {
+      "path": "05_figures/Figure_4/data/approved_artwork/Fig_04.pdf",
+      "sha256": "d04e24432d9fd4a754c362f99c51bea00784eea22416feb3d2e3da3577e200a2"
+    },
+    "fig5": {
+      "path": "05_figures/Figure_4/data/approved_artwork/Fig_05.pdf",
+      "sha256": "5800d4f2c2805d2a0653185d7f6199077a9a38bab4872a323acc7a4de2949ffe"
+    },
+    "s5": {
+      "path": "05_figures/Figure_4/data/approved_artwork/Figure_S5.pdf",
+      "sha256": "7a415e68028d6882314960371a1c2a771e225fc63bab0193dbfe8087aca442fd"
+    }
+  },
+  "crops": {
+    "a-d": {
+      "source": "fig4",
+      "clip": [
+        0.0,
+        8.0,
+        595.0,
+        372.0
+      ],
+      "target": [
+        58.0,
+        6.0,
+        534.0,
+        297.2
+      ],
+      "redacted_text": []
+    },
+    "e": {
+      "source": "fig4",
+      "clip": [
+        322.0,
+        372.0,
+        485.0,
+        546.0
+      ],
+      "target": [
+        4.0,
+        304.0,
+        137.66,
+        446.68
+      ],
+      "redacted_text": [
+        "k",
+        "f"
+      ]
+    },
+    "f": {
+      "source": "fig4",
+      "clip": [
+        322.0,
+        532.0,
+        595.0,
+        815.0
+      ],
+      "target": [
+        140.0,
+        300.0,
+        281.96,
+        447.16
+      ],
+      "redacted_text": [
+        "k"
+      ]
+    },
+    "h": {
+      "source": "fig5",
+      "clip": [
+        343.0,
+        8.0,
+        595.0,
+        136.0
+      ],
+      "target": [
+        292.0,
+        306.0,
+        589.36,
+        457.04
+      ],
+      "redacted_text": [
+        "b"
+      ]
+    },
+    "g": {
+      "source": "fig5",
+      "clip": [
+        0.0,
+        8.0,
+        352.0,
+        575.0
+      ],
+      "target": [
+        4.0,
+        458.0,
+        236.32,
+        832.22
+      ],
+      "redacted_text": [
+        "a",
+        "b",
+        "c",
+        "f"
+      ]
+    },
+    "k": {
+      "source": "fig5",
+      "clip": [
+        352.0,
+        346.0,
+        595.0,
+        575.0
+      ],
+      "target": [
+        304.0,
+        690.0,
+        459.52,
+        836.56
+      ],
+      "redacted_text": [
+        "i"
+      ]
+    }
+  },
+  "new_panels": {
+    "i": {
+      "file": "fig4_i_p4.pdf",
+      "sha256": "6e95573bf051674c945e27f3901792359ee28ec227e4f340a75fb6a9fa1c51ea",
+      "target": [
+        244.0,
+        458.0,
+        586.99,
+        573.36
+      ]
+    },
+    "j": {
+      "file": "fig4_j_p1.pdf",
+      "sha256": "a3f06bbb9b719b18e350da27673cd5584107924be1cb259636d8f8b54dcec207",
+      "target": [
+        244.0,
+        576.0,
+        586.99,
+        691.36
+      ]
+    }
+  },
+  "letters": {
+    "e": [
+      4,
+      304
+    ],
+    "f": [
+      140,
+      304
+    ],
+    "h": [
+      292,
+      304
+    ],
+    "g": [
+      4,
+      460
+    ],
+    "i": [
+      240,
+      458
+    ],
+    "j": [
+      240,
+      576
+    ],
+    "k": [
+      296,
+      690
+    ]
+  },
+  "output_sha256": "ae13d05ca791a0e3cc20b6a3bc8955db56795abd8de71d263464223bac1b30b8"
+}

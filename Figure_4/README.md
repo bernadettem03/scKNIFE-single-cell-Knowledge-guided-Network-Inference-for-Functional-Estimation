@@ -1,0 +1,31 @@
+# Figure 4
+
+`outputs/Figure_4_final.pdf` (`.png`) is Figure 4 (a–k): the in-house TNBC atlas and its epithelial scKNIFE programmes.
+It is compiled by `extract_scripts/build_figure4_merged.py` (env `fig4_pymupdf`) from the approved artwork in
+`data/approved_artwork/` and the panels in `outputs/panels_merged/`; `outputs/Figure_4_final_build.json` records the
+crops, source checksums and letters.
+
+| Panel | Content | Drawn by |
+|---|---|---|
+| a–d | sampling schematic, clinical annotations, SingleR major labels on the H-derived UMAP, Wu marker dot plot | this folder (atlas panels a–d) |
+| e | CNV score on the UMAP | this folder (atlas panel f) |
+| f | TNBCtype subtype correlations | this folder (atlas panel k) |
+| g | nine epithelial programmes | `epithelial_programmes/` (panel a) |
+| h | programme → component → cell type → patient network | `epithelial_programmes/` (panel b) |
+| i, j | P4 and P1, biopsy → surgery, matched epithelial cells: PG1, IFI27, CD74, APOL6 | `extract_scripts/draw_fig4_new_panels.py` |
+| k | P4 matched-cell programme-shift schematic | `epithelial_programmes/` (panel i) |
+
+The remaining atlas and programme panels appear in Supplementary Figure 4A and 4B
+(`../Supplementary/Figure_S4/README.md`).
+
+## Rebuild
+1. `python extract_scripts/draw_fig4_new_panels.py` (env `scknife_may`): writes `outputs/panels_merged/` (panels i, j and
+   the Supplementary Figure 4 panels for cell types and PG1 vs IM). P4/P1 node activity is the global z of
+   log1p(max(H·W, 0)) across 36,963 epithelial cells; stored values in `epithelial_programmes/data/derived/` are reproduced
+   and every Δ matches `Figure_5_P1_P4_all_cell_sensitivity.csv`.
+2. `python extract_scripts/build_figure4_merged.py` (env `fig4_pymupdf`): writes `outputs/Figure_4_final.pdf/.png`.
+
+The atlas panels themselves: run `Figure_4_complete.ipynb`, which draws every panel live from the tables and shows the
+compiled page in its last section, or `python plot_figure4_one_page.py` / `02_plot.ipynb` for the single-source page
+(`outputs/Figure_4.pdf`). `data/singler/overlays.h5` supplies the saved CNV scores and status, the UMAP check and the
+recorded subtype calls. The scripts do not rerun SingleR, CNV inference or subtype assignment.

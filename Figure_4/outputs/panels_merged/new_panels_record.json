@@ -1,0 +1,55 @@
+{
+  "b": {
+    "cells": 69391,
+    "same_lineage_fraction": 0.6001931086163912,
+    "scknife_labels": [
+      "basal_myoepithelial",
+      "epithelial",
+      "epithelial cycling",
+      "mammary epithelial cell",
+      "fibroblasts",
+      "pericytes",
+      "t cytotoxic cell",
+      "mono mac",
+      "pdc"
+    ]
+  },
+  "f2": {
+    "spearman_rho": 0.8571428571428573,
+    "spearman_p": 0.01369732661532562
+  },
+  "i_j": {
+    "P4_NG1": {
+      "matched": -0.8092301028327081,
+      "all_cells": -2.242705505172521
+    },
+    "P4_IFI27": {
+      "matched": -0.801961461680394,
+      "all_cells": -1.846349920420176
+    },
+    "P4_CD74": {
+      "matched": -1.0516541736947698,
+      "all_cells": -2.0579028093708422
+    },
+    "P4_APOL6": {
+      "matched": -0.8612149188162146,
+      "all_cells": -1.9347834277043043
+    },
+    "P1_NG1": {
+      "matched": 0.28625944378720547,
+      "all_cells": 0.7607979741929276
+    },
+    "P1_IFI27": {
+      "matched": 0.5670657539608953,
+      "all_cells": 0.9065723111241712
+    },
+    "P1_CD74": {
+      "matched": 0.4201143370362873,
+      "all_cells": 0.8135098647601401
+    },
+    "P1_APOL6": {
+      "matched": 0.14256757733081127,
+      "all_cells": 0.5751482653364021
+    }
+  }
+}
