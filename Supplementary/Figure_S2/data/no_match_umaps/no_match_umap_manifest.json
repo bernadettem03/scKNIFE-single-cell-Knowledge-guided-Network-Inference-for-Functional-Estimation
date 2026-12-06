@@ -521,8 +521,6 @@
       "n_clusters": 8,
       "counts_csv": "scknife_bassez_c1_author_vs_scknife_counts.csv",
       "counts_csv_sha256": "1122735c0746ae1af2b1d443d32ee30a3180934d6fda8d58fcf64055ad46e91b",
-      "combined_png": "scknife_bassez_c1_points.png",
-      "combined_png_sha256": "db1efb7e45b0014b9dff9f27d75fbcfefb235f29a98f0acf8bfa251da887ae77",
       "author_order": [
         "B_cell",
         "Cancer_cell",
@@ -534,14 +532,14 @@
         "T_cell"
       ],
       "author_colors": {
-        "B_cell": "#185d8c",
-        "Cancer_cell": "#c7630b",
-        "Endothelial_cell": "#1e7b51",
-        "Fibroblast": "#a71e1f",
-        "Mast_cell": "#8532c5",
-        "Myeloid_cell": "#6d433b",
-        "pDC": "#b15d97",
-        "T_cell": "#8d934c"
+        "B_cell": "#0072B2",
+        "Cancer_cell": "#009E73",
+        "Endothelial_cell": "#CC79A7",
+        "Fibroblast": "#D55E00",
+        "Mast_cell": "#F0E442",
+        "Myeloid_cell": "#6B6B6B",
+        "T_cell": "#FDB462",
+        "pDC": "#BEBADA"
       },
       "scknife_order": [
         "b cell naive",
@@ -554,14 +552,14 @@
         "t cytotoxic cell"
       ],
       "scknife_colors": {
-        "b cell naive": "#185d8c",
-        "plasma cell": "#8caec6",
-        "epithelial cell": "#c7630b",
-        "epithelial luminal mature": "#e3b185",
-        "endothelial cell": "#1e7b51",
-        "fibroblasts": "#a71e1f",
-        "monocytes": "#6d433b",
-        "t cytotoxic cell": "#8d934c"
+        "b cell naive": "#0072b2",
+        "plasma cell": "#73b1d5",
+        "epithelial cell": "#009e73",
+        "epithelial luminal mature": "#73cab2",
+        "monocytes": "#6b6b6b",
+        "endothelial cell": "#cc79a7",
+        "fibroblasts": "#d55e00",
+        "t cytotoxic cell": "#fdb462"
       },
       "scknife_label_author_majority": {
         "b cell naive": "B_cell",
@@ -572,15 +570,7 @@
         "monocytes": "Myeloid_cell",
         "plasma cell": "B_cell",
         "t cytotoxic cell": "T_cell"
-      },
-      "xlim": [
-        -13.35417568,
-        19.55487368
-      ],
-      "ylim": [
-        -8.312288072,
-        22.379253772
-      ]
+      }
     },
     "scknife/bassez_c2": {
       "method": "scknife",
@@ -595,8 +585,6 @@
       "n_clusters": 8,
       "counts_csv": "scknife_bassez_c2_author_vs_scknife_counts.csv",
       "counts_csv_sha256": "fc5f187bba9d5a8d008b2b75e6a772e7166a5c4dc60e269c034baf5dcf32a92e",
-      "combined_png": "scknife_bassez_c2_points.png",
-      "combined_png_sha256": "04dc5cd979493d700665b963b7d5dee451657352cae60289124ffffc531c2ec3",
       "author_order": [
         "B_cell",
         "Cancer_cell",
@@ -608,14 +596,14 @@
         "T_cell"
       ],
       "author_colors": {
-        "B_cell": "#185d8c",
-        "Cancer_cell": "#c7630b",
-        "Endothelial_cell": "#1e7b51",
-        "Fibroblast": "#a71e1f",
-        "Mast_cell": "#8532c5",
-        "Myeloid_cell": "#6d433b",
-        "pDC": "#b15d97",
-        "T_cell": "#8d934c"
+        "B_cell": "#0072B2",
+        "Cancer_cell": "#009E73",
+        "Endothelial_cell": "#CC79A7",
+        "Fibroblast": "#D55E00",
+        "Mast_cell": "#F0E442",
+        "Myeloid_cell": "#6B6B6B",
+        "T_cell": "#FDB462",
+        "pDC": "#BEBADA"
       },
       "scknife_order": [
         "plasma cell",
@@ -628,14 +616,14 @@
         "gamma delta t cell"
       ],
       "scknife_colors": {
-        "plasma cell": "#185d8c",
-        "basal cell": "#c7630b",
-        "epithelial luminal mature": "#e3b185",
-        "endothelial": "#1e7b51",
-        "fibroblasts": "#a71e1f",
-        "myoepithelial cell": "#d38e8f",
-        "myeloid cell": "#6d433b",
-        "gamma delta t cell": "#8d934c"
+        "plasma cell": "#0072b2",
+        "basal cell": "#009e73",
+        "epithelial luminal mature": "#73cab2",
+        "myeloid cell": "#6b6b6b",
+        "endothelial": "#cc79a7",
+        "fibroblasts": "#d55e00",
+        "myoepithelial cell": "#e8a673",
+        "gamma delta t cell": "#fdb462"
       },
       "scknife_label_author_majority": {
         "basal cell": "Cancer_cell",
@@ -646,15 +634,7 @@
         "myeloid cell": "Myeloid_cell",
         "myoepithelial cell": "Fibroblast",
         "plasma cell": "B_cell"
-      },
-      "xlim": [
-        -8.27486616,
-        20.582927159999997
-      ],
-      "ylim": [
-        -8.396023824,
-        20.170792224
-      ]
+      }
     },
     "scknife/wu_tnbc": {
       "method": "scknife",
@@ -669,8 +649,6 @@
       "n_clusters": 9,
       "counts_csv": "scknife_wu_tnbc_author_vs_scknife_counts.csv",
       "counts_csv_sha256": "7dd0003047788d02a5aa4c86d56d1de6403562427c01ba5cfccca94a0d211406",
-      "combined_png": "scknife_wu_tnbc_points.png",
-      "combined_png_sha256": "1c3c49e92f65cac90b407dbba260487e30de851fbce62410fb3f3c9faed1e2a3",
       "author_order": [
         "B.cells",
         "CAFs",
@@ -683,15 +661,15 @@
         "T.cells"
       ],
       "author_colors": {
-        "B.cells": "#185d8c",
-        "CAFs": "#c7630b",
-        "Cancer.Epithelial": "#1e7b51",
-        "Endothelial": "#a71e1f",
-        "Myeloid": "#8532c5",
-        "Normal.Epithelial": "#6d433b",
-        "Plasmablasts": "#b15d97",
-        "PVL": "#8d934c",
-        "T.cells": "#1294a1"
+        "B.cells": "#0072B2",
+        "CAFs": "#E69F00",
+        "Cancer.Epithelial": "#009E73",
+        "Endothelial": "#CC79A7",
+        "Myeloid": "#6B6B6B",
+        "Normal.Epithelial": "#8DD3C7",
+        "PVL": "#80B1D3",
+        "Plasmablasts": "#FB8072",
+        "T.cells": "#FDB462"
       },
       "scknife_order": [
         "myoepithelial cell",
@@ -705,15 +683,15 @@
         "t cytotoxic cell"
       ],
       "scknife_colors": {
-        "cafs": "#c7630b",
-        "myoepithelial cell": "#e3b185",
-        "basal cell": "#1e7b51",
-        "epithelial luminal mature": "#44916e",
-        "epithelial luminal progenitor": "#145236",
-        "mammary epithelial cell": "#8ebda8",
-        "monocytes": "#8532c5",
-        "plasma cell": "#b15d97",
-        "t cytotoxic cell": "#1294a1"
+        "basal cell": "#009e73",
+        "epithelial luminal mature": "#26ad88",
+        "epithelial luminal progenitor": "#006f50",
+        "mammary epithelial cell": "#73cab2",
+        "monocytes": "#6b6b6b",
+        "cafs": "#e69f00",
+        "myoepithelial cell": "#f1ca73",
+        "plasma cell": "#fb8072",
+        "t cytotoxic cell": "#fdb462"
       },
       "scknife_label_author_majority": {
         "basal cell": "Cancer.Epithelial",
@@ -725,15 +703,7 @@
         "myoepithelial cell": "CAFs",
         "plasma cell": "Plasmablasts",
         "t cytotoxic cell": "T.cells"
-      },
-      "xlim": [
-        -7.075985456,
-        23.798678056
-      ],
-      "ylim": [
-        -14.70795732,
-        21.13822332
-      ]
+      }
     },
     "scknife/shiao": {
       "method": "scknife",
@@ -748,8 +718,6 @@
       "n_clusters": 9,
       "counts_csv": "scknife_shiao_author_vs_scknife_counts.csv",
       "counts_csv_sha256": "47b418419c2104aa53112d4543bc0445d394b0a6fa2ac79279515411fabe5cba",
-      "combined_png": "scknife_shiao_points.png",
-      "combined_png_sha256": "7d26527f9647aaa450a4f682388793cd27cf05be152e5d8e015bc6e256f7aa22",
       "author_order": [
         "Bcell",
         "Endothelial",
@@ -761,14 +729,14 @@
         "Tcell"
       ],
       "author_colors": {
-        "Bcell": "#185d8c",
-        "Endothelial": "#c7630b",
-        "Epithelial": "#1e7b51",
-        "Fibroblasts": "#a71e1f",
-        "mastcell": "#8532c5",
-        "myeloid": "#6d433b",
-        "PVL": "#b15d97",
-        "Tcell": "#8d934c"
+        "Bcell": "#0072B2",
+        "Endothelial": "#CC79A7",
+        "Epithelial": "#56B4E9",
+        "Fibroblasts": "#D55E00",
+        "PVL": "#80B1D3",
+        "Tcell": "#FDB462",
+        "mastcell": "#F0E442",
+        "myeloid": "#6B6B6B"
       },
       "scknife_order": [
         "b cell naive",
@@ -782,15 +750,15 @@
         "gamma delta t cell"
       ],
       "scknife_colors": {
-        "b cell naive": "#185d8c",
-        "endothelial cell": "#c7630b",
-        "basal_myoepithelial": "#1e7b51",
-        "epithelial cycling": "#44916e",
-        "epithelial luminal mature": "#145236",
-        "myoepithelial cell": "#8ebda8",
-        "fibroblasts": "#a71e1f",
-        "gamma delta t cell": "#8d934c",
-        "macrophages": "#6d433b"
+        "b cell naive": "#0072b2",
+        "basal_myoepithelial": "#56b4e9",
+        "epithelial cycling": "#6fbfec",
+        "epithelial luminal mature": "#3c7ea3",
+        "myoepithelial cell": "#a2d6f3",
+        "macrophages": "#6b6b6b",
+        "endothelial cell": "#cc79a7",
+        "fibroblasts": "#d55e00",
+        "gamma delta t cell": "#fdb462"
       },
       "scknife_label_author_majority": {
         "b cell naive": "Bcell",
@@ -802,15 +770,7 @@
         "gamma delta t cell": "Tcell",
         "macrophages": "myeloid",
         "myoepithelial cell": "Epithelial"
-      },
-      "xlim": [
-        -9.70383116,
-        23.97178816
-      ],
-      "ylim": [
-        -11.3582212,
-        16.9897322
-      ]
+      }
     },
     "scknife/crc": {
       "method": "scknife",
@@ -825,8 +785,6 @@
       "n_clusters": 6,
       "counts_csv": "scknife_crc_author_vs_scknife_counts.csv",
       "counts_csv_sha256": "4705774f5c57ed0b04fc38245f3e03c5d70669148674771125484c879337cc4b",
-      "combined_png": "scknife_crc_points.png",
-      "combined_png_sha256": "09eb0e533b92e63872b4ffc68fb6a1a92718b2e7699524ed8d80ee8dce47fc27",
       "author_order": [
         "B cells",
         "Epithelial cells",
@@ -836,12 +794,12 @@
         "T cells"
       ],
       "author_colors": {
-        "B cells": "#185d8c",
-        "Epithelial cells": "#c7630b",
-        "Mast cells": "#1e7b51",
-        "Myeloids": "#a71e1f",
-        "Stromal cells": "#8532c5",
-        "T cells": "#6d433b"
+        "B cells": "#0072B2",
+        "Epithelial cells": "#56B4E9",
+        "Mast cells": "#F0E442",
+        "Myeloids": "#6B6B6B",
+        "Stromal cells": "#D55E00",
+        "T cells": "#FDB462"
       },
       "scknife_order": [
         "plasma cell",
@@ -852,12 +810,12 @@
         "cd8 t cell"
       ],
       "scknife_colors": {
-        "b cell": "#185d8c",
-        "plasma cell": "#8caec6",
-        "epithelial": "#c7630b",
-        "monocytes": "#a71e1f",
-        "cafs": "#8532c5",
-        "cd8 t cell": "#6d433b"
+        "b cell": "#0072b2",
+        "plasma cell": "#73b1d5",
+        "epithelial": "#56b4e9",
+        "monocytes": "#6b6b6b",
+        "cafs": "#d55e00",
+        "cd8 t cell": "#fdb462"
       },
       "scknife_label_author_majority": {
         "b cell": "B cells",
@@ -866,15 +824,7 @@
         "epithelial": "Epithelial cells",
         "monocytes": "Myeloids",
         "plasma cell": "B cells"
-      },
-      "xlim": [
-        -11.587827911376953,
-        20.219735374450682
-      ],
-      "ylim": [
-        -11.207777862548829,
-        18.177393798828124
-      ]
+      }
     },
     "scknife/lung": {
       "method": "scknife",
@@ -889,8 +839,6 @@
       "n_clusters": 8,
       "counts_csv": "scknife_lung_author_vs_scknife_counts.csv",
       "counts_csv_sha256": "6369b7759227c85f0c651fabb191954f5712dde209dd4672bbec8b45ac80173e",
-      "combined_png": "scknife_lung_points.png",
-      "combined_png_sha256": "3a485d14d81eb3d34483f9083faa5a336ee1bccaef0cb434ec4bcf78fa3ec61d",
       "author_order": [
         "B lymphocytes",
         "Endothelial cells",
@@ -902,14 +850,14 @@
         "T lymphocytes"
       ],
       "author_colors": {
-        "B lymphocytes": "#185d8c",
-        "Endothelial cells": "#c7630b",
-        "Epithelial cells": "#1e7b51",
-        "Fibroblasts": "#a71e1f",
-        "MAST cells": "#8532c5",
-        "Myeloid cells": "#6d433b",
-        "NK cells": "#b15d97",
-        "T lymphocytes": "#8d934c"
+        "B lymphocytes": "#0072B2",
+        "Endothelial cells": "#CC79A7",
+        "Epithelial cells": "#56B4E9",
+        "Fibroblasts": "#D55E00",
+        "MAST cells": "#F0E442",
+        "Myeloid cells": "#6B6B6B",
+        "NK cells": "#FDB462",
+        "T lymphocytes": "#FDB462"
       },
       "scknife_order": [
         "b cell",
@@ -922,14 +870,14 @@
         "cd4 t cell"
       ],
       "scknife_colors": {
-        "b cell": "#185d8c",
-        "endothelial": "#c7630b",
-        "nk cell": "#e3b185",
-        "epithelial": "#1e7b51",
-        "cafs": "#a71e1f",
-        "mast cell": "#8532c5",
-        "monocytes": "#6d433b",
-        "cd4 t cell": "#8d934c"
+        "b cell": "#0072b2",
+        "epithelial": "#56b4e9",
+        "monocytes": "#6b6b6b",
+        "endothelial": "#cc79a7",
+        "nk cell": "#e3b5cf",
+        "cafs": "#d55e00",
+        "mast cell": "#f0e442",
+        "cd4 t cell": "#fdb462"
       },
       "scknife_label_author_majority": {
         "b cell": "B lymphocytes",
@@ -940,15 +888,7 @@
         "mast cell": "MAST cells",
         "monocytes": "Myeloid cells",
         "nk cell": "Endothelial cells"
-      },
-      "xlim": [
-        -8.760652084350586,
-        23.068624992370605
-      ],
-      "ylim": [
-        -9.254528961181641,
-        20.104174575805665
-      ]
+      }
     }
   },
   "scknife_panel_generator": "generate_scknife_panels.py"

@@ -1,0 +1,168 @@
+{
+  "generator": "Supplementary/Figure_S2/extract_scripts/generate_scknife_panels.py",
+  "palette": "Figure 2 author palette (CATEGORY_PALETTE over canonical author types)",
+  "datasets": {
+    "bassez_c1": {
+      "file": "scknife_celltype_bassez_c1.csv.gz",
+      "sha256": "e29323d50fc5d796297b99e107ad13ed042915bbb03570c610b6fe7f796d26b1",
+      "cell_count": 82120,
+      "scknife_order": [
+        "b cell naive",
+        "plasma cell",
+        "epithelial luminal mature",
+        "epithelial cell",
+        "endothelial cell",
+        "fibroblasts",
+        "monocytes",
+        "t cytotoxic cell"
+      ],
+      "scknife_colors": {
+        "b cell naive": "#0072b2",
+        "plasma cell": "#73b1d5",
+        "epithelial cell": "#009e73",
+        "epithelial luminal mature": "#73cab2",
+        "monocytes": "#6b6b6b",
+        "endothelial cell": "#cc79a7",
+        "fibroblasts": "#d55e00",
+        "t cytotoxic cell": "#fdb462"
+      },
+      "assignment_file": "03_benchmarking/01_scknife_runs/bassez_cohort_A/data/celltype/celltype_assignment_method_zscore_celltype.csv",
+      "assignment_sha256": "02e55c52c57ff7c90f5386f300a4772919188e0a6c29b62344146693c7db300a"
+    },
+    "bassez_c2": {
+      "file": "scknife_celltype_bassez_c2.csv.gz",
+      "sha256": "d87cb1fb21e7b3a92c41aa9147ac3956c2afbecff9c7944971fe1eecb1973e54",
+      "cell_count": 36721,
+      "scknife_order": [
+        "plasma cell",
+        "basal cell",
+        "epithelial luminal mature",
+        "endothelial",
+        "fibroblasts",
+        "myoepithelial cell",
+        "myeloid cell",
+        "gamma delta t cell"
+      ],
+      "scknife_colors": {
+        "plasma cell": "#0072b2",
+        "basal cell": "#009e73",
+        "epithelial luminal mature": "#73cab2",
+        "myeloid cell": "#6b6b6b",
+        "endothelial": "#cc79a7",
+        "fibroblasts": "#d55e00",
+        "myoepithelial cell": "#e8a673",
+        "gamma delta t cell": "#fdb462"
+      },
+      "assignment_file": "03_benchmarking/01_scknife_runs/bassez_cohort_B/data/celltype/celltype_assignment_method_zscore_celltype.csv",
+      "assignment_sha256": "33d824036256e7be8f489bbf653698b8e962d30488fdf5fcf85a1d93f7ef6bf6"
+    },
+    "wu_tnbc": {
+      "file": "scknife_celltype_wu_tnbc.csv.gz",
+      "sha256": "8c45763b91231320c3c1f79c32bc93fe6753444da17e1f32cb4d798b2c51ebbb",
+      "cell_count": 42512,
+      "scknife_order": [
+        "myoepithelial cell",
+        "cafs",
+        "epithelial luminal mature",
+        "basal cell",
+        "mammary epithelial cell",
+        "epithelial luminal progenitor",
+        "monocytes",
+        "plasma cell",
+        "t cytotoxic cell"
+      ],
+      "scknife_colors": {
+        "basal cell": "#009e73",
+        "epithelial luminal mature": "#26ad88",
+        "epithelial luminal progenitor": "#006f50",
+        "mammary epithelial cell": "#73cab2",
+        "monocytes": "#6b6b6b",
+        "cafs": "#e69f00",
+        "myoepithelial cell": "#f1ca73",
+        "plasma cell": "#fb8072",
+        "t cytotoxic cell": "#fdb462"
+      },
+      "assignment_file": "03_benchmarking/01_scknife_runs/wu/data/celltype/celltype_assignment_method_zscore_celltype.csv",
+      "assignment_sha256": "69b2a24d2e2174c005232b3ef20cd1ad27819c46e5bef032248d669fb3e544e2"
+    },
+    "shiao": {
+      "file": "scknife_celltype_shiao.csv.gz",
+      "sha256": "7594c747bde1f73d2e6e2502d46e6fd6aef750068513901333afa1e1baea8281",
+      "cell_count": 262070,
+      "scknife_order": [
+        "b cell naive",
+        "endothelial cell",
+        "myoepithelial cell",
+        "epithelial luminal mature",
+        "epithelial cycling",
+        "basal_myoepithelial",
+        "fibroblasts",
+        "macrophages",
+        "gamma delta t cell"
+      ],
+      "scknife_colors": {
+        "b cell naive": "#0072b2",
+        "basal_myoepithelial": "#56b4e9",
+        "epithelial cycling": "#6fbfec",
+        "epithelial luminal mature": "#3c7ea3",
+        "myoepithelial cell": "#a2d6f3",
+        "macrophages": "#6b6b6b",
+        "endothelial cell": "#cc79a7",
+        "fibroblasts": "#d55e00",
+        "gamma delta t cell": "#fdb462"
+      },
+      "assignment_file": "03_benchmarking/01_scknife_runs/shiao/data/celltype/celltype_assignment_method_zscore_celltype.csv",
+      "assignment_sha256": "89ba64b3266ecff1ebf7245e46c81d52dbf5dc412fb29708b5c1224d09cd3fc1"
+    },
+    "crc": {
+      "file": "scknife_celltype_crc.csv.gz",
+      "sha256": "2ae7bd2cd9d345a217da5c5074227e6c4dfafde16279f511ed0109fd76ad32e1",
+      "cell_count": 63689,
+      "scknife_order": [
+        "plasma cell",
+        "b cell",
+        "epithelial",
+        "monocytes",
+        "cafs",
+        "cd8 t cell"
+      ],
+      "scknife_colors": {
+        "b cell": "#0072b2",
+        "plasma cell": "#73b1d5",
+        "epithelial": "#56b4e9",
+        "monocytes": "#6b6b6b",
+        "cafs": "#d55e00",
+        "cd8 t cell": "#fdb462"
+      },
+      "assignment_file": "additional_analysis/other_organs/02_scknife_runs/crc/data/celltype/celltype_assignment_method_zscore_celltype.csv",
+      "assignment_sha256": "26528d2ad4c2b905038ea73f3f861aa12bcac17339687aacecc65bca088cdb3a"
+    },
+    "lung": {
+      "file": "scknife_celltype_lung.csv.gz",
+      "sha256": "a5e8e7e6a068b502a6ab0ee1dad62dd4084dcabf7503599a5e99d76e0ca267a4",
+      "cell_count": 88144,
+      "scknife_order": [
+        "b cell",
+        "endothelial",
+        "nk cell",
+        "epithelial",
+        "cafs",
+        "mast cell",
+        "monocytes",
+        "cd4 t cell"
+      ],
+      "scknife_colors": {
+        "b cell": "#0072b2",
+        "epithelial": "#56b4e9",
+        "monocytes": "#6b6b6b",
+        "endothelial": "#cc79a7",
+        "nk cell": "#e3b5cf",
+        "cafs": "#d55e00",
+        "mast cell": "#f0e442",
+        "cd4 t cell": "#fdb462"
+      },
+      "assignment_file": "additional_analysis/other_organs/02_scknife_runs/lung/data/celltype/celltype_assignment_method_zscore_celltype.csv",
+      "assignment_sha256": "8f6777572bf8d8315d8ee9110e09262a76fec5fd4b9ba73a235b3e1e6e515a0c"
+    }
+  }
+}
