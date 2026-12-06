@@ -1,0 +1,17 @@
+term,direction,log2_cms3_vs_cms2,q,cms3_above_cms2_median,cms2_above_cms3_median
+negative regulation of morphogenesis of an epithelium (GO:1905331),CMS3 higher,0.5775099,0.0231058252714416,6,0
+exocyst localization (GO:0051601),CMS3 higher,0.5641813,0.0368612107921318,6,1
+negative regulation of ruffle assembly (GO:1900028),CMS3 higher,0.5010132,0.0231058252714416,6,0
+positive regulation of podosome assembly (GO:0071803),CMS3 higher,0.47321087,0.0141547049441786,6,0
+positive regulation of heat generation (GO:0031652),CMS3 higher,0.443856,0.0431370434282427,6,1
+regulation of microvillus assembly (GO:0032534),CMS3 higher,0.44106147,0.0129751461988304,6,0
+regulation of fever generation (GO:0031620),CMS3 higher,0.42722577,0.0431370434282427,6,1
+positive regulation of myeloid cell apoptotic process (GO:0033034),CMS3 higher,0.42085496,0.0231058252714416,6,1
+mRNA pseudouridine synthesis (GO:1990481),CMS2 higher,-0.5382801,0.0231058252714416,0,14
+mitochondrial tRNA modification (GO:0070900),CMS2 higher,-0.47085643,0.0368612107921318,0,12
+pentose metabolic process (GO:0019321),CMS2 higher,-0.44679886,0.0258493184972808,0,12
+mitochondrial RNA processing (GO:0000963),CMS2 higher,-0.4429211,0.0368612107921318,0,12
+N-terminal peptidyl-methionine acetylation (GO:0017196),CMS2 higher,-0.4404308,0.0308320305714782,0,12
+mitochondrial tRNA methylation (GO:0070901),CMS2 higher,-0.4333232,0.0368612107921318,0,12
+glycerolipid biosynthetic process (GO:0045017),CMS2 higher,-0.40837097,0.0159694107062528,0,13
+mitochondrial tRNA processing (GO:0090646),CMS2 higher,-0.40461802,0.0431370434282427,0,12

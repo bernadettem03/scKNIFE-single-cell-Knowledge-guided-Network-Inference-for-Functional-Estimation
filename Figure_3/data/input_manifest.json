@@ -173,5 +173,25 @@
     "bytes": 32093,
     "sha256": "779a49235b2946f1ade8e03ec5d5fa21f34b6e13261ecd081b453a9a83dd806c",
     "source": "Method 5 task scores (figure3_extended_baseline_tasks.extract_patient_task_scores) for Bassez A B cells, Pre and On, >=20 cells/timepoint; screen statistics from intermediate/data/Figure_3_v9/bassez_A_longitudinal_full_screen.csv"
+  },
+  "fig3_crc_cms_hallmark_patients.csv": {
+    "bytes": 6735,
+    "sha256": "e5abb96d9d0cfb1eea765c8d53c38697d7bf6d305633799cb0ba95c1499b1f08",
+    "source": "additional_analysis/other_organs/03_benchmark/data/crc_cms_* (crc_cms_epithelial.py)"
+  },
+  "fig3_crc_cms_task_display.csv": {
+    "bytes": 3990,
+    "sha256": "660f7ca741bd728739aeb5263f83dc79ab43e5109c0673174e35f002a1fc6260",
+    "source": "additional_analysis/other_organs/03_benchmark/data/crc_cms_* (crc_cms_epithelial.py)"
+  },
+  "fig3_crc_cms_task_patients.csv": {
+    "bytes": 7702,
+    "sha256": "3a84b400bf79ca871b292e94759a1be9ea30ae7e8d64255419935b207c1f706b",
+    "source": "additional_analysis/other_organs/03_benchmark/data/crc_cms_* (crc_cms_epithelial.py)"
+  },
+  "fig3_crc_cms_go_display.csv": {
+    "bytes": 1600,
+    "sha256": "27fd2774134af7b09aeb1d838066178a060694304e5f75354e5a03448b3b3ec9",
+    "source": "additional_analysis/other_organs/03_benchmark/data/crc_cms_* (crc_cms_epithelial.py)"
   }
 }

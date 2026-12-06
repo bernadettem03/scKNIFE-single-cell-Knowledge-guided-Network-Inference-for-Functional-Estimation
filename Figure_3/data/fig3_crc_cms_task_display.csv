@@ -1,0 +1,31 @@
+task,module,log2_cms3_vs_cms2,q,cms3_above_cms2_median,cms2_above_cms3_median,log2_cms3_vs_cms2_raw,p_raw
+"Biosynthesis of core4 (N-Acetyl-beta-D-glucosaminyl-1,6-(N-acetyl-beta-D-glucosaminyl-1,3)-N-acetyl-D-galactosaminyl-R)",Mucin O-glycosylation & sulfation,0.8349048,0.0040341495449854,6,0,0.5546112,0.0009803921568627
+Biosynthesis of Tn_antigen (Glycoprotein N-acetyl-D-galactosamine),Mucin O-glycosylation & sulfation,0.7049363,0.0232443854734876,6,0,0.38915133,0.0153766769865841
+"Biosynthesis of core2 (beta-D-Galactosyl-1,3-(N-acetyl-beta-D-glucosaminyl-1,6)-N-acetyl-D-galactosaminyl-R)",Mucin O-glycosylation & sulfation,0.62562037,0.0070066807886589,6,0,0.29454637,0.0153766769865841
+3'-Phospho-5'-adenylyl sulfate synthesis,Mucin O-glycosylation & sulfation,0.4676522,0.0070066807886589,6,0,,
+O-linked glycosylation,Mucin O-glycosylation & sulfation,0.2723533,0.0105392156862745,6,0,0.09715167,0.2740454076367389
+Conversion of glutamate to proline,Proline / ornithine from glutamine,-0.066085786,0.0070066807886589,0,14,-0.27259248,0.0506707946336429
+Synthesis of ornithine from glutamine,Proline / ornithine from glutamine,-0.08437886,0.0027734778121775,0,14,-0.26484028,0.0256449948400412
+Synthesis of proline from glutamine,Proline / ornithine from glutamine,-0.12310462,0.0284004127966976,0,14,-0.31096962,0.0325593395252837
+Phenylalanine to phenylacetate (via phenylacetaldehyde),Monoamine synthesis,-0.21754527,0.0064714482284141,0,14,-0.50038844,0.0046439628482972
+Tyrosine to adrenaline,Monoamine synthesis,-0.4109186,0.0284004127966976,0,14,-0.7276995,0.0087203302373581
+Phenylalanine to phenylacetaldehyde,Monoamine synthesis,-0.44977653,0.0027734778121775,0,14,-0.843794,0.0022703818369453
+Synthesis of serotonin from tryptophan,Monoamine synthesis,-0.8923751,0.0027734778121775,0,14,-1.2581611,0.0022703818369453
+Tyrosine to dopamine,Monoamine synthesis,-0.9806982,0.0027734778121775,0,14,-1.3644756,0.0009803921568627
+Conversion of histidine to histamine,Monoamine synthesis,-1.0805186,0.0027734778121775,0,14,-1.5189197,0.0006191950464396
+Presence of the thioredoxin system through the thioredoxin reductase activity,Redox (glutathione / thioredoxin),-0.73320305,0.0027734778121775,0,14,-1.0245026,0.0009803921568627
+Glutathionate synthesis,Redox (glutathione / thioredoxin),-0.9186544,0.0027734778121775,0,14,-1.1870269,0.0046439628482972
+GPI-anchor,Glycan & lipid anchors,-0.2422359,0.0462246302029583,0,12,-0.5294738,0.0117131062951496
+UDP-galactose synthesis,Glycan & lipid anchors,-0.32977355,0.0040341495449854,0,14,-0.53071606,0.0117131062951496
+Synthesis of phosphatidylinositol from inositol,Glycan & lipid anchors,-0.45425284,0.0284004127966976,0,12,-0.8249712,0.0153766769865841
+Sialylation (addition of sialic acid),Glycan & lipid anchors,-0.61188555,0.0027734778121775,0,14,-0.8580644,0.0046439628482972
+Synthesis of testosterone from androstenedione,Steroid conversion,-0.123061806,0.0070066807886589,0,14,-0.43860182,0.0117131062951496
+Conversion of estrone (E1) to estradiol-17beta (E2),Steroid conversion,-0.15194272,0.0040341495449854,0,14,-0.46575868,0.0117131062951496
+Cysteine synthesis (need serine and methionine),Sulfur amino acids,-0.10881455,0.0070066807886589,0,14,-0.37276188,0.0256449948400412
+Homocysteine synthesis (need methionine),Sulfur amino acids,-0.118641585,0.0070066807886589,0,14,-0.39666653,0.0200206398348813
+Pyridoxal-phosphate synthesis,Other,0.6902033,0.0070066807886589,6,0,0.4283851,0.0200206398348813
+Synthesis of thromboxane from arachidonate,Other,0.5813904,0.0462246302029583,5,0,0.42237604,0.0913312693498452
+Disulfide bond formation,Other,0.3627082,0.0284004127966976,6,1,0.13931596,0.0325593395252837
+Conversion of aspartate to arginine,Other,0.15994255,0.0369797041623667,6,1,0.0396766,0.9043859649122808
+Synthesis of methylglyoxal,Other,0.074780345,0.0462246302029583,6,1,-0.08942739,0.2740454076367389
+Krebs cycle - NADH generation,Other,-0.088477075,0.0369797041623667,0,13,-0.3191522,0.0256449948400412
