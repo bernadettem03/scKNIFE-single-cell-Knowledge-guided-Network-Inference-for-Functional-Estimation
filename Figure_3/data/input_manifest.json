@@ -75,8 +75,8 @@
     "source": "data/Figure_3_v9/task_umap_metadata.csv"
   },
   "task_umap_render_audit.csv": {
-    "bytes": 4123,
-    "sha256": "ebc007137318fa00a6fbdb55fccf8b20cfe85329669e300d19338e21253efe54",
+    "bytes": 4047,
+    "sha256": "68cd9018f12109bd44a2dbcff000533dd5bd8fcd992e64ac845a9c077f3d4d59",
     "source": "data/Figure_3_v9/task_umap_render_audit.csv"
   },
   "task_umap_validation.csv": {
@@ -162,17 +162,17 @@
   "fig3_g_bcell_task_patient_deltas.csv": {
     "bytes": 9352,
     "sha256": "91644480bd0adca88b997c2bdc0feffafe0e372102f156b798b2cffe90692ef8",
-    "source": "Method 5 task scores (figure3_extended_baseline_tasks.extract_patient_task_scores) for Bassez A B cells, Pre and On, >=20 cells/timepoint; screen statistics from intermediate/data/Figure_3_v9/bassez_A_longitudinal_full_screen.csv"
+    "source": "MEIA task scores (figure3_extended_baseline_tasks.extract_patient_task_scores) for Bassez A B cells, Pre and On, >=20 cells/timepoint; screen statistics from intermediate/data/Figure_3_v9/bassez_A_longitudinal_full_screen.csv"
   },
   "fig3_h_bcell_help_metabolism.csv": {
     "bytes": 510,
     "sha256": "5edd2f040f079e6455744531fe661251d74227e574f451145eafac9c0071dcbd",
-    "source": "Method 5 task scores (figure3_extended_baseline_tasks.extract_patient_task_scores) for Bassez A B cells, Pre and On, >=20 cells/timepoint; screen statistics from intermediate/data/Figure_3_v9/bassez_A_longitudinal_full_screen.csv"
+    "source": "MEIA task scores (figure3_extended_baseline_tasks.extract_patient_task_scores) for Bassez A B cells, Pre and On, >=20 cells/timepoint; screen statistics from intermediate/data/Figure_3_v9/bassez_A_longitudinal_full_screen.csv"
   },
   "fig3_bcell_task_coupling_summary.csv": {
     "bytes": 32093,
     "sha256": "779a49235b2946f1ade8e03ec5d5fa21f34b6e13261ecd081b453a9a83dd806c",
-    "source": "Method 5 task scores (figure3_extended_baseline_tasks.extract_patient_task_scores) for Bassez A B cells, Pre and On, >=20 cells/timepoint; screen statistics from intermediate/data/Figure_3_v9/bassez_A_longitudinal_full_screen.csv"
+    "source": "MEIA task scores (figure3_extended_baseline_tasks.extract_patient_task_scores) for Bassez A B cells, Pre and On, >=20 cells/timepoint; screen statistics from intermediate/data/Figure_3_v9/bassez_A_longitudinal_full_screen.csv"
   },
   "fig3_crc_cms_hallmark_patients.csv": {
     "bytes": 6735,
