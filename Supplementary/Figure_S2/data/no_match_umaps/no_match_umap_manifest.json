@@ -570,6 +570,34 @@
         "monocytes": "Myeloid_cell",
         "plasma cell": "B_cell",
         "t cytotoxic cell": "T_cell"
+      },
+      "lineage_csv": "scknife_bassez_c1_lineage_pct.csv",
+      "lineage_csv_sha256": "c3430400d427cd983b27906569c0c8fc6a888683bf979ec7585e8a4369151935",
+      "lineage_order": [
+        "T/NK",
+        "B/plasma",
+        "Myeloid",
+        "Stromal",
+        "Endothelial",
+        "Epithelial"
+      ],
+      "lineage_of": {
+        "B_cell": "B/plasma",
+        "Cancer_cell": "Epithelial",
+        "Endothelial_cell": "Endothelial",
+        "Fibroblast": "Stromal",
+        "Mast_cell": "Myeloid",
+        "Myeloid_cell": "Myeloid",
+        "pDC": "Myeloid",
+        "T_cell": "T/NK",
+        "b cell naive": "B/plasma",
+        "plasma cell": "B/plasma",
+        "epithelial luminal mature": "Epithelial",
+        "epithelial cell": "Epithelial",
+        "endothelial cell": "Endothelial",
+        "fibroblasts": "Stromal",
+        "monocytes": "Myeloid",
+        "t cytotoxic cell": "T/NK"
       }
     },
     "scknife/bassez_c2": {
@@ -634,6 +662,34 @@
         "gamma delta t cell": "T_cell",
         "myeloid cell": "Myeloid_cell",
         "plasma cell": "B_cell"
+      },
+      "lineage_csv": "scknife_bassez_c2_lineage_pct.csv",
+      "lineage_csv_sha256": "e50350b111e9fdb1b27a04844aeb871fa9158b4bc33153c0d7b5910efcd01710",
+      "lineage_order": [
+        "T/NK",
+        "B/plasma",
+        "Myeloid",
+        "Stromal",
+        "Endothelial",
+        "Epithelial"
+      ],
+      "lineage_of": {
+        "B_cell": "B/plasma",
+        "Cancer_cell": "Epithelial",
+        "Endothelial_cell": "Endothelial",
+        "Fibroblast": "Stromal",
+        "Mast_cell": "Myeloid",
+        "Myeloid_cell": "Myeloid",
+        "pDC": "Myeloid",
+        "T_cell": "T/NK",
+        "plasma cell": "B/plasma",
+        "basal cell": "Epithelial",
+        "epithelial luminal mature": "Epithelial",
+        "endothelial": "Endothelial",
+        "fibroblasts": "Stromal",
+        "basal_myoepithelial": "Epithelial",
+        "myeloid cell": "Myeloid",
+        "gamma delta t cell": "T/NK"
       }
     },
     "scknife/wu_tnbc": {
@@ -703,6 +759,36 @@
         "monocytes": "Myeloid",
         "plasma cell": "Plasmablasts",
         "t cytotoxic cell": "T.cells"
+      },
+      "lineage_csv": "scknife_wu_tnbc_lineage_pct.csv",
+      "lineage_csv_sha256": "31653fc3b78e2e71b72d5b265fe9c714099408de0f52b8f0ddf7e8d997347d0c",
+      "lineage_order": [
+        "T/NK",
+        "B/plasma",
+        "Myeloid",
+        "Stromal",
+        "Endothelial",
+        "Epithelial"
+      ],
+      "lineage_of": {
+        "B.cells": "B/plasma",
+        "CAFs": "Stromal",
+        "Cancer.Epithelial": "Epithelial",
+        "Endothelial": "Endothelial",
+        "Myeloid": "Myeloid",
+        "Normal.Epithelial": "Epithelial",
+        "Plasmablasts": "B/plasma",
+        "PVL": "Stromal",
+        "T.cells": "T/NK",
+        "fibroblasts": "Stromal",
+        "cafs": "Stromal",
+        "epithelial luminal mature": "Epithelial",
+        "basal cell": "Epithelial",
+        "mammary epithelial cell": "Epithelial",
+        "epithelial luminal progenitor": "Epithelial",
+        "monocytes": "Myeloid",
+        "plasma cell": "B/plasma",
+        "t cytotoxic cell": "T/NK"
       }
     },
     "scknife/shiao": {
@@ -767,6 +853,34 @@
         "fibroblasts": "Fibroblasts",
         "gamma delta t cell": "Tcell",
         "macrophages": "myeloid"
+      },
+      "lineage_csv": "scknife_shiao_lineage_pct.csv",
+      "lineage_csv_sha256": "bbb83212326f5f294d5dafc36af5b1b90e7d827a0203bf5ed56e81998cce8b1e",
+      "lineage_order": [
+        "T/NK",
+        "B/plasma",
+        "Myeloid",
+        "Stromal",
+        "Endothelial",
+        "Epithelial"
+      ],
+      "lineage_of": {
+        "Bcell": "B/plasma",
+        "Endothelial": "Endothelial",
+        "Epithelial": "Epithelial",
+        "Fibroblasts": "Stromal",
+        "mastcell": "Myeloid",
+        "myeloid": "Myeloid",
+        "PVL": "Stromal",
+        "Tcell": "T/NK",
+        "b cell naive": "B/plasma",
+        "endothelial cell": "Endothelial",
+        "basal_myoepithelial": "Epithelial",
+        "epithelial luminal mature": "Epithelial",
+        "epithelial cycling": "Epithelial",
+        "fibroblasts": "Stromal",
+        "macrophages": "Myeloid",
+        "gamma delta t cell": "T/NK"
       }
     },
     "scknife/crc": {
@@ -821,6 +935,29 @@
         "epithelial": "Epithelial cells",
         "monocytes": "Myeloids",
         "plasma cell": "B cells"
+      },
+      "lineage_csv": "scknife_crc_lineage_pct.csv",
+      "lineage_csv_sha256": "ac78d10abe36885ee7f92a8905391130e05402397f4506c7e462985cc63ca1a6",
+      "lineage_order": [
+        "T/NK",
+        "B/plasma",
+        "Myeloid",
+        "Stromal",
+        "Epithelial"
+      ],
+      "lineage_of": {
+        "B cells": "B/plasma",
+        "Epithelial cells": "Epithelial",
+        "Mast cells": "Myeloid",
+        "Myeloids": "Myeloid",
+        "Stromal cells": "Stromal",
+        "T cells": "T/NK",
+        "plasma cell": "B/plasma",
+        "b cell": "B/plasma",
+        "epithelial": "Epithelial",
+        "monocytes": "Myeloid",
+        "cafs": "Stromal",
+        "cd8 t cell": "T/NK"
       }
     },
     "scknife/lung": {
@@ -885,6 +1022,34 @@
         "mast cell": "MAST cells",
         "monocytes": "Myeloid cells",
         "nk cell": "Endothelial cells"
+      },
+      "lineage_csv": "scknife_lung_lineage_pct.csv",
+      "lineage_csv_sha256": "70cc08d57dbf1d1ff797497f3e07f23bebfd35ac935a308d46b23bd8d6d3aa50",
+      "lineage_order": [
+        "T/NK",
+        "B/plasma",
+        "Myeloid",
+        "Stromal",
+        "Endothelial",
+        "Epithelial"
+      ],
+      "lineage_of": {
+        "B lymphocytes": "B/plasma",
+        "Endothelial cells": "Endothelial",
+        "Epithelial cells": "Epithelial",
+        "Fibroblasts": "Stromal",
+        "MAST cells": "Myeloid",
+        "Myeloid cells": "Myeloid",
+        "NK cells": "T/NK",
+        "T lymphocytes": "T/NK",
+        "b cell": "B/plasma",
+        "endothelial": "Endothelial",
+        "nk cell": "T/NK",
+        "epithelial": "Epithelial",
+        "cafs": "Stromal",
+        "mast cell": "Myeloid",
+        "monocytes": "Myeloid",
+        "cd4 t cell": "T/NK"
       }
     }
   },
