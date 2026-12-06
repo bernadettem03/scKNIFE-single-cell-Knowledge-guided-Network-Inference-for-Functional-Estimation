@@ -1,0 +1,9 @@
+author_cell_type,b cell,endothelial,nk cell,epithelial,cafs,mast cell,monocytes,cd4 t cell
+B lymphocytes,5612,1,0,17,0,4,217,95
+Endothelial cells,0,1948,5,1,3,0,1,38
+Epithelial cells,1,4,0,10899,4,1,24,40
+Fibroblasts,0,2,0,10,3341,1,13,21
+MAST cells,0,4,0,1,0,2854,28,1
+Myeloid cells,38,13,0,36,3,0,25363,13
+NK cells,0,0,0,0,6,0,2,7820
+T lymphocytes,39,2,0,8,1,13,26,29570
