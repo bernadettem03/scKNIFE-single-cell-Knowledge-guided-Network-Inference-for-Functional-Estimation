@@ -1,9 +1,9 @@
-author_cell_type,b cell naive,endothelial cell,myoepithelial cell,epithelial luminal mature,epithelial cycling,basal_myoepithelial,fibroblasts,macrophages,gamma delta t cell
-Bcell,6418,6,8389,1,0,1,6,401,3529
-Endothelial,5,21699,756,148,13,33,58,7,17
-Epithelial,4,70,22680,20786,7929,6528,128,25,199
-Fibroblasts,20,116,17183,391,59,82,25872,171,265
-mastcell,2,0,94,0,0,0,1,18,243
-myeloid,145,2,2101,3,1,1,12,30369,2485
-PVL,11,138,6278,132,12,70,1643,34,143
-Tcell,56,2,8054,0,0,5,2,427,65591
+author_cell_type,b cell naive,endothelial cell,basal_myoepithelial,epithelial luminal mature,epithelial cycling,fibroblasts,macrophages,gamma delta t cell
+Bcell,6418,6,8390,1,0,6,401,3529
+Endothelial,5,21699,789,148,13,58,7,17
+Epithelial,4,70,29208,20786,7929,128,25,199
+Fibroblasts,20,116,17265,391,59,25872,171,265
+mastcell,2,0,94,0,0,1,18,243
+myeloid,145,2,2102,3,1,12,30369,2485
+PVL,11,138,6348,132,12,1643,34,143
+Tcell,56,2,8059,0,0,2,427,65591

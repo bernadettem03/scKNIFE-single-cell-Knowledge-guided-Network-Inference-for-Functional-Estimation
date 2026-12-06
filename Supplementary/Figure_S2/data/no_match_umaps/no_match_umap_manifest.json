@@ -579,12 +579,12 @@
       "source_dir": "figure2",
       "source_sha256": "78d823522c3f4d432d8d93592ae6788d40edc106e12120e5a232fd75c9840367",
       "assignment_file": "03_benchmarking/01_scknife_runs/bassez_cohort_B/data/celltype/celltype_assignment_method_zscore_celltype.csv",
-      "assignment_sha256": "33d824036256e7be8f489bbf653698b8e962d30488fdf5fcf85a1d93f7ef6bf6",
+      "assignment_sha256": "cdc82578c0344f6e1a3b4b878e54ba3178d596308a53442f87145cee3eaacc59",
       "assignment_rule": "z-score per cell type across clusters, tissue cell types (zscore_celltype)",
       "cell_count": 36721,
       "n_clusters": 8,
       "counts_csv": "scknife_bassez_c2_author_vs_scknife_counts.csv",
-      "counts_csv_sha256": "fc5f187bba9d5a8d008b2b75e6a772e7166a5c4dc60e269c034baf5dcf32a92e",
+      "counts_csv_sha256": "8fd03713e993fe0cbfef18cbad047e76764dde1c920613f8e7e0a22259b2836a",
       "author_order": [
         "B_cell",
         "Cancer_cell",
@@ -611,7 +611,7 @@
         "epithelial luminal mature",
         "endothelial",
         "fibroblasts",
-        "myoepithelial cell",
+        "basal_myoepithelial",
         "myeloid cell",
         "gamma delta t cell"
       ],
@@ -621,18 +621,18 @@
         "epithelial luminal mature": "#73cab2",
         "myeloid cell": "#6b6b6b",
         "endothelial": "#cc79a7",
-        "fibroblasts": "#d55e00",
-        "myoepithelial cell": "#e8a673",
+        "basal_myoepithelial": "#d55e00",
+        "fibroblasts": "#e8a673",
         "gamma delta t cell": "#fdb462"
       },
       "scknife_label_author_majority": {
         "basal cell": "Cancer_cell",
+        "basal_myoepithelial": "Fibroblast",
         "endothelial": "Endothelial_cell",
         "epithelial luminal mature": "Cancer_cell",
         "fibroblasts": "Fibroblast",
         "gamma delta t cell": "T_cell",
         "myeloid cell": "Myeloid_cell",
-        "myoepithelial cell": "Fibroblast",
         "plasma cell": "B_cell"
       }
     },
@@ -643,12 +643,12 @@
       "source_dir": "figure2",
       "source_sha256": "186bb964166a0e8e270069475cc3a43f1ce6802e07181c2f6e41c93d3b306084",
       "assignment_file": "03_benchmarking/01_scknife_runs/wu/data/celltype/celltype_assignment_method_zscore_celltype.csv",
-      "assignment_sha256": "69b2a24d2e2174c005232b3ef20cd1ad27819c46e5bef032248d669fb3e544e2",
+      "assignment_sha256": "03e631075012b214a80fc743375490a6e61bed550f92466669ddfa31b2be476c",
       "assignment_rule": "z-score per cell type across clusters, tissue cell types (zscore_celltype)",
       "cell_count": 42512,
       "n_clusters": 9,
       "counts_csv": "scknife_wu_tnbc_author_vs_scknife_counts.csv",
-      "counts_csv_sha256": "7dd0003047788d02a5aa4c86d56d1de6403562427c01ba5cfccca94a0d211406",
+      "counts_csv_sha256": "74b7934b62df42ff65f7e0bd366b495ff21f0e765b968b48ec7fc2b3bfa7e0eb",
       "author_order": [
         "B.cells",
         "CAFs",
@@ -672,7 +672,7 @@
         "T.cells": "#FDB462"
       },
       "scknife_order": [
-        "myoepithelial cell",
+        "fibroblasts",
         "cafs",
         "epithelial luminal mature",
         "basal cell",
@@ -689,7 +689,7 @@
         "mammary epithelial cell": "#73cab2",
         "monocytes": "#6b6b6b",
         "cafs": "#e69f00",
-        "myoepithelial cell": "#f1ca73",
+        "fibroblasts": "#f1ca73",
         "plasma cell": "#fb8072",
         "t cytotoxic cell": "#fdb462"
       },
@@ -698,9 +698,9 @@
         "cafs": "CAFs",
         "epithelial luminal mature": "Cancer.Epithelial",
         "epithelial luminal progenitor": "Cancer.Epithelial",
+        "fibroblasts": "CAFs",
         "mammary epithelial cell": "Cancer.Epithelial",
         "monocytes": "Myeloid",
-        "myoepithelial cell": "CAFs",
         "plasma cell": "Plasmablasts",
         "t cytotoxic cell": "T.cells"
       }
@@ -712,12 +712,12 @@
       "source_dir": "figure2",
       "source_sha256": "bf1de53e1c2fbdfbeffb782579bde0136a446f90c12e858f76a5f69729946412",
       "assignment_file": "03_benchmarking/01_scknife_runs/shiao/data/celltype/celltype_assignment_method_zscore_celltype.csv",
-      "assignment_sha256": "89ba64b3266ecff1ebf7245e46c81d52dbf5dc412fb29708b5c1224d09cd3fc1",
+      "assignment_sha256": "7a0f3741b60ee8d20fbd3658a907e0bf920dedac35a1610c2bf68a5c7c42c5f3",
       "assignment_rule": "z-score per cell type across clusters, tissue cell types (zscore_celltype)",
       "cell_count": 262070,
       "n_clusters": 9,
       "counts_csv": "scknife_shiao_author_vs_scknife_counts.csv",
-      "counts_csv_sha256": "47b418419c2104aa53112d4543bc0445d394b0a6fa2ac79279515411fabe5cba",
+      "counts_csv_sha256": "99fbdb56ac05fa02e37e2c9981415b3f9d2c612a9df87e88fbd1ca7d9bb7ea2a",
       "author_order": [
         "Bcell",
         "Endothelial",
@@ -741,10 +741,9 @@
       "scknife_order": [
         "b cell naive",
         "endothelial cell",
-        "myoepithelial cell",
+        "basal_myoepithelial",
         "epithelial luminal mature",
         "epithelial cycling",
-        "basal_myoepithelial",
         "fibroblasts",
         "macrophages",
         "gamma delta t cell"
@@ -752,9 +751,8 @@
       "scknife_colors": {
         "b cell naive": "#0072b2",
         "basal_myoepithelial": "#56b4e9",
-        "epithelial cycling": "#6fbfec",
-        "epithelial luminal mature": "#3c7ea3",
-        "myoepithelial cell": "#a2d6f3",
+        "epithelial cycling": "#7cc5ee",
+        "epithelial luminal mature": "#2f6380",
         "macrophages": "#6b6b6b",
         "endothelial cell": "#cc79a7",
         "fibroblasts": "#d55e00",
@@ -768,8 +766,7 @@
         "epithelial luminal mature": "Epithelial",
         "fibroblasts": "Fibroblasts",
         "gamma delta t cell": "Tcell",
-        "macrophages": "myeloid",
-        "myoepithelial cell": "Epithelial"
+        "macrophages": "myeloid"
       }
     },
     "scknife/crc": {
