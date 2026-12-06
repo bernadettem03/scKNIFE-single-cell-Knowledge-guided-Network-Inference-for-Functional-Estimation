@@ -193,5 +193,25 @@
     "bytes": 1600,
     "sha256": "27fd2774134af7b09aeb1d838066178a060694304e5f75354e5a03448b3b3ec9",
     "source": "additional_analysis/other_organs/03_benchmark/data/crc_cms_* (crc_cms_epithelial.py)"
+  },
+  "s3c_crc_cms_gene_stats.csv": {
+    "bytes": 2862,
+    "sha256": "69a86923062c753d02d28a8b10d5ae77e258450977d3626d30b6db16872d628b",
+    "source": "additional_analysis/other_organs/03_benchmark/data/crc_cms_validation_* (crc_cms_validation.py)"
+  },
+  "s3c_crc_cms_gene_patients.csv": {
+    "bytes": 16335,
+    "sha256": "9c5f09f301b0e989ec6afc533d1866aa89ee1460133219d339aff90201fc3199",
+    "source": "additional_analysis/other_organs/03_benchmark/data/crc_cms_validation_* (crc_cms_validation.py)"
+  },
+  "s3c_crc_cms_score_genes_task.csv": {
+    "bytes": 27960,
+    "sha256": "33a87c915865c701def53653b03d1572deed20351755703cd523a4874fcbb6da",
+    "source": "additional_analysis/other_organs/03_benchmark/data/crc_cms_validation_* (crc_cms_validation.py)"
+  },
+  "s3c_crc_cms_score_genes_hallmark.csv": {
+    "bytes": 5977,
+    "sha256": "4102474d77520044f02ba6c92ef528a95a1ca9eda49a6911acd10adb210fcd0d",
+    "source": "additional_analysis/other_organs/03_benchmark/data/crc_cms_validation_* (crc_cms_validation.py)"
   }
 }
