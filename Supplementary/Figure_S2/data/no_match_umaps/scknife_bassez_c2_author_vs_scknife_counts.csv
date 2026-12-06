@@ -1,0 +1,9 @@
+author_cell_type,plasma cell,basal cell,epithelial luminal mature,endothelial,fibroblasts,myoepithelial cell,myeloid cell,gamma delta t cell
+B_cell,1304,33,0,1,8,1,2,196
+Cancer_cell,131,5049,3061,18,28,70,34,92
+Endothelial_cell,36,14,0,2752,16,54,1,21
+Fibroblast,136,70,21,84,4890,924,23,112
+Mast_cell,0,1,0,0,0,0,9,3
+Myeloid_cell,50,607,8,10,122,8,4610,54
+pDC,168,3,0,0,1,0,5,4
+T_cell,46,39,6,7,13,3,6,11756

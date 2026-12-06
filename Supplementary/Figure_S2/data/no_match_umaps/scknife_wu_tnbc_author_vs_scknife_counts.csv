@@ -1,0 +1,10 @@
+author_cell_type,myoepithelial cell,cafs,epithelial luminal mature,basal cell,mammary epithelial cell,epithelial luminal progenitor,monocytes,plasma cell,t cytotoxic cell
+B.cells,0,30,0,5,0,0,1880,21,40
+CAFs,2147,379,0,0,3,0,20,1,1
+Cancer.Epithelial,1064,2,4018,3391,1185,1166,3,1,6
+Endothelial,1059,295,1,0,7,1,20,0,0
+Myeloid,3,185,1,4,1,0,6183,3,42
+Normal.Epithelial,138,3,13,798,0,2,2,0,1
+Plasmablasts,3,110,14,8,1,0,28,2495,8
+PVL,906,314,5,0,21,0,17,0,1
+T.cells,7,115,2,12,3,0,33,77,14207

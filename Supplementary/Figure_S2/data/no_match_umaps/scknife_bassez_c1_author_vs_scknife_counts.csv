@@ -1,0 +1,9 @@
+author_cell_type,b cell naive,plasma cell,epithelial luminal mature,epithelial cell,endothelial cell,fibroblasts,monocytes,t cytotoxic cell
+B_cell,3784,1835,1245,3,2,5,3,105
+Cancer_cell,19,20,12582,11571,38,487,119,553
+Endothelial_cell,3,0,19,0,2429,1,0,13
+Fibroblast,14,0,225,1,8,6533,0,39
+Mast_cell,3,1,78,2,1,0,10,92
+Myeloid_cell,74,1,1890,76,9,13,6203,398
+pDC,6,0,433,0,0,0,0,5
+T_cell,45,4,563,10,5,12,102,30428
