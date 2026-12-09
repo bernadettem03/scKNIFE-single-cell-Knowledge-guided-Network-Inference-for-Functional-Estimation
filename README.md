@@ -7,7 +7,7 @@ builders in `extract_scripts/` and shown in the last section of the complete not
 
 | Paper page | Folder | Complete notebook(s) | Compiled page |
 | --- | --- | --- | --- |
-| Figure 1 | `Figure_1/` | — | — |
+| Figure 1 | `Figure_1/` | `Figure_1_complete.ipynb` | `outputs/Figure_1_final.pdf` |
 | Figure 2 | `Figure_2/` | `Figure_2_complete.ipynb` | `outputs/Figure_2.pdf` |
 | Figure 3 | `Figure_3/` | `Figure_3_complete.ipynb` | `outputs/Figure_3.pdf` |
 | Figure 4 | `Figure_4/` (+ `epithelial_programmes/`) | `Figure_4_complete.ipynb`, `epithelial_programmes/Figure_4_programmes_complete.ipynb` | `outputs/Figure_4_final.pdf` |

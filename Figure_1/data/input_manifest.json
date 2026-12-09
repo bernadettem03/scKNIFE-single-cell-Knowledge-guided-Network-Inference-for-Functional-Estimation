@@ -1,0 +1,31 @@
+{
+  "graph": {
+    "path": "02_knowledge_graphs/built_graphs/version_1/unified_graph.graphml",
+    "sha256": "679559b1f6f0f4ace53bbe4d600e632b1610979eb077dc77effcea83f5a01d24",
+    "nodes": 22951,
+    "edges": 216079,
+    "node_kinds": {
+      "gene": 14525,
+      "GO_term": 6036,
+      "cellchat_entity": 1157,
+      "reaction": 787,
+      "task": 218,
+      "cell_type": 95,
+      "cell_state": 83,
+      "geneset": 50
+    }
+  },
+  "layout": {
+    "method": "igraph layout_drl",
+    "seed": 0
+  },
+  "edge_sample": {
+    "n": 40000,
+    "seed": 0
+  },
+  "files": {
+    "fig1_v1_graph_summary.csv": "41284b2748d721dfac0cb49086332a7d99327c48a4e4108f72d8ec58c33f118e",
+    "fig1_v1_layout.csv.gz": "4bb91735e4f2fc71d955b360ee13a207707a48e059ce4a29d39fe6e15d6c682c",
+    "fig1_v1_edges_sample.csv.gz": "83585e0f04a7937ccda3070b962e4b8204982d0c2ee5eb576a6d024663002220"
+  }
+}

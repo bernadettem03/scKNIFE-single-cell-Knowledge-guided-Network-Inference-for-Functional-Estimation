@@ -1,0 +1,27 @@
+{
+  "approved_artwork": {
+    "path": "data/approved_artwork/Fig_01.pdf",
+    "sha256": "38b48146210fc5fe3ce44a710079ef641dbc5ba0d7d4f006f8407f607620833b",
+    "panel_a_crop_pt": [
+      0,
+      0,
+      595.28,
+      321.0
+    ]
+  },
+  "band_b_d": {
+    "path": "outputs/panels/Figure_1_b_d.pdf",
+    "sha256": "0b66c32e71706687c71ac45c0790796b746b962a822c7865e84dac6f90e3eb77",
+    "placed_pt": [
+      0.0,
+      334.0,
+      595.28,
+      509.0
+    ]
+  },
+  "page_pt": [
+    595.28,
+    841.89
+  ],
+  "output_sha256": "f4cbbe0c072ab89633404ed2955031021cae1ed7ad555c0a9dda7d67fc6a2518"
+}
