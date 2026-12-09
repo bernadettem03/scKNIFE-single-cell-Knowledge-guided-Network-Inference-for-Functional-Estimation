@@ -1,0 +1,30 @@
+{
+  "figure": "Figure S6",
+  "pages": 1,
+  "size": "A4 landscape",
+  "panel_order": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "files": {
+    "Figure_S6.pdf": {
+      "bytes": 917375,
+      "sha256": "abfff966deb2e593f1aeebc721e0dae46fcc44958d3919c6dd25411431930756"
+    },
+    "Figure_S6.png": {
+      "bytes": 1185927,
+      "sha256": "84caeb75df04f54d44ff13c2afff73d6876490a04ce07d512fae988beb59916d"
+    },
+    "Figure_S6.svg": {
+      "bytes": 1424669,
+      "sha256": "8e2f3c88f83ad8faf7728ea7a677a1afc3e5a87c42404542db31c596ff59338f"
+    },
+    "Figure_S6_preview.png": {
+      "bytes": 456220,
+      "sha256": "9c0a83a00b17da22a73a5d3183cbe1c7e4411bb45db9bcaedb3546bfc85b902e"
+    }
+  }
+}

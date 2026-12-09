@@ -26,6 +26,6 @@ The remaining atlas and programme panels appear in Supplementary Figure 4A and 4
 2. `python extract_scripts/build_figure4_merged.py` (env `fig4_pymupdf`): writes `outputs/Figure_4_final.pdf/.png`.
 
 The atlas panels themselves: run `Figure_4_complete.ipynb`, which draws every panel live from the tables and shows the
-compiled page in its last section, or `python plot_figure4_one_page.py` / `02_plot.ipynb` for the single-source page
-(`outputs/Figure_4.pdf`). `data/singler/overlays.h5` supplies the saved CNV scores and status, the UMAP check and the
+compiled page in its last section. The single-figure page of these panels (`plot_figure4_one_page.py`) and its notebooks
+are in `../source_pipelines/Figure_4/`. `data/singler/overlays.h5` supplies the saved CNV scores and status, the UMAP check and the
 recorded subtype calls. The scripts do not rerun SingleR, CNV inference or subtype assignment.

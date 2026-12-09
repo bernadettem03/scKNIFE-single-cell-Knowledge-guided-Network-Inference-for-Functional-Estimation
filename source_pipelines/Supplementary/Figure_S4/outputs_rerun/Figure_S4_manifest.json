@@ -1,0 +1,134 @@
+{
+  "notebook": "Figure_S4.ipynb",
+  "mode": "plot_only",
+  "analysis_recomputed": false,
+  "source": "data/fig4_supplementary_plot_data.h5",
+  "source_sha256": "b2ca27415a56577aa1193fc12c7a027099bab8e4083628cc4eaab0170bef6969",
+  "panel_order": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g"
+  ],
+  "environment": {
+    "python": "3.9.21",
+    "scanpy": "1.9.6",
+    "cnsplots": "unavailable; matplotlib/scanpy fallback"
+  },
+  "legacy_panel_mapping": {
+    "a": "T",
+    "b": "R",
+    "c": "S",
+    "d": "Q",
+    "e": "N",
+    "f": "M"
+  },
+  "fields": {
+    "a": [
+      "atlas/patient_site",
+      "atlas/patient_site_counts"
+    ],
+    "b": [
+      "atlas/composition_counts"
+    ],
+    "c": [
+      "marker_dotplots/genes",
+      "marker_dotplots/fraction_expressing"
+    ],
+    "d": [
+      "atlas/umap",
+      "atlas/celltype"
+    ],
+    "e": [
+      "cnv_qc/umap",
+      "cnv_qc/cnv_leiden"
+    ],
+    "f": [
+      "cnv_provisional/umap",
+      "cnv_provisional/status"
+    ],
+    "g": [
+      "../../Figure_4/data/figure4_kl_data.npz"
+    ]
+  },
+  "renderers": {
+    "a": "matplotlib",
+    "b": "matplotlib",
+    "c": "matplotlib",
+    "d": "scanpy",
+    "e": "scanpy",
+    "f": "scanpy",
+    "g": "matplotlib"
+  },
+  "export": {
+    "svg_text": "editable",
+    "rasterized_panels": [
+      "d",
+      "e",
+      "f"
+    ],
+    "raster_dpi": 300,
+    "umap_point_size": 0.2,
+    "umap_alpha": 0.9
+  },
+  "individual_outputs": {
+    "a": {
+      "png": "outputs_rerun/panels/S4_a_patient_site_composition.png",
+      "pdf": "outputs_rerun/panels/S4_a_patient_site_composition.pdf"
+    },
+    "b": {
+      "png": "outputs_rerun/panels/S4_b_overall_composition.png",
+      "pdf": "outputs_rerun/panels/S4_b_overall_composition.pdf"
+    },
+    "c": {
+      "png": "outputs_rerun/panels/S4_c_canonical_marker_expression.png",
+      "pdf": "outputs_rerun/panels/S4_c_canonical_marker_expression.pdf"
+    },
+    "d": {
+      "png": "outputs_rerun/panels/S4_d_celltype_umap.png",
+      "pdf": "outputs_rerun/panels/S4_d_celltype_umap.pdf"
+    },
+    "e": {
+      "png": "outputs_rerun/panels/S4_e_cnv_clusters.png",
+      "pdf": "outputs_rerun/panels/S4_e_cnv_clusters.pdf"
+    },
+    "f": {
+      "png": "outputs_rerun/panels/S4_f_cnv_shortlist.png",
+      "pdf": "outputs_rerun/panels/S4_f_cnv_shortlist.pdf"
+    },
+    "g": {
+      "png": "outputs/panels/S4_g_minor_marker_dotplot.png",
+      "pdf": "outputs/panels/S4_g_minor_marker_dotplot.pdf"
+    }
+  },
+  "compiled_outputs": {
+    "png": "outputs_rerun/Figure_S4.png",
+    "pdf": "outputs_rerun/Figure_S4.pdf"
+  },
+  "checks": {
+    "cells": 69391,
+    "specimens": 15,
+    "markers": 59,
+    "cnv_clusters": 26,
+    "cnv_low": 27421,
+    "cnv_high": 41970,
+    "minor_labels": 29,
+    "minor_marker_positions": 58
+  },
+  "compiled_pages": 2,
+  "page_outputs": {
+    "1": {
+      "pdf": "outputs/Figure_S4_page_1.pdf",
+      "png": "outputs/Figure_S4_page_1.png",
+      "png_dpi": 300
+    },
+    "2": {
+      "pdf": "outputs/Figure_S4_page_2.pdf",
+      "png": "outputs/Figure_S4_page_2.png",
+      "png_dpi": 300
+    }
+  }
+}
