@@ -5,13 +5,14 @@ Vector crops of the approved artwork in submitted_manuscript/scKNIFE_NAR_for_pri
 Figure_S4_B.pdf, Figure_S5.pdf, Fig_04.pdf, Fig_05.pdf). Inside each crop the old panel letters are redacted
 (only the letter glyph; titles such as "D  Spermidine synthesis" keep their words) and new letters are set at the
 same place in Carlito Bold; everything outside the crop is removed before placing.
-  S4A atlas annotation, minor identities and copy-number support (main a-e):
-      old S4 a, b (specimen & overall composition); standard vs scKNIFE cell types (new panel);
-      Fig 4 e (SingleR minor UMAP); old S4 g (29-identity minor marker dot plot);
-      Fig 4 h-j (EPCAM, DCN, C1QA); old S4 e, f (CNV clusters, status); Fig 4 g (CNV score distribution)
-  S4B subtype, programme structure and within-patient changes (main f-k):
-      PG1 vs IM (new panel); old S5 A, B, C, F, D, E; Fig 5 j;
-      Fig 5 c-e (P4 TAP1, NFKB2, COL6A1); old S5 J, K (all vs matched); old S5 H, I (P2 MYC, spermidine)
+  S4A atlas annotation, minor identities and copy-number support (main a-d):
+      specimen and overall composition; standard vs scKNIFE cell types (new panel);
+      SingleR minor UMAP; 29-identity minor marker dot plot; EPCAM, DCN, C1QA;
+      CNV score UMAP, CNV clusters, CNV status, CNV score distribution
+  S4B subtype, programme structure and within-patient changes (main e-i):
+      PG1 vs IM (new panel); patient coverage; programme-by-state heatmaps; patient H factors; PG7 tasks;
+      programme activity across epithelial cells; P4 TAP1, NFKB2, COL6A1; all-cell vs matched estimators (P4, P1);
+      programme network (n)
 Run in the fig4_pymupdf environment. Writes outputs/Figure_S4A.pdf, Figure_S4B.pdf (+ .png) and
 outputs/Figure_S4_pages_build.json.
 """
@@ -43,10 +44,11 @@ PAGES = {
         ("new:fig4_b_celltype_umaps.pdf", None, (8, 198), 0.80, "c"),
         ("fig4", (0, 372, 322, 546), (312, 190), 0.85, [(r"^e$", "d")]),
         ("s4b", (10, 4, 806, 535), (34, 338), 0.65, [(r"^g$", "e")]),
-        ("fig4", (25, 546, 322, 712), (8, 692), 0.80, [(r"^h$", "f"), (r"^i$", "g"), (r"^j$", "h")]),
-        ("s4a", (298, 682, 765, 868), (254, 684), 0.48, [(r"^e$", "i"), (r"^f$", "j")]),
-        ("s4a", (315, 970, 650, 1102), (262, 773), 0.48, []),
-        ("fig4", (485, 372, 595, 546), (502, 694), 0.72, [(r"^g$", "k")]),
+        ("fig4", (25, 546, 322, 712), (8, 696), 0.66, [(r"^h$", "f"), (r"^i$", "g"), (r"^j$", "h")]),
+        ("fig4", (322, 372, 485, 546), (206, 692), 0.60, [(r"^f$", "i"), (r"^k$", "")]),
+        ("s4a", (298, 682, 765, 868), (306, 684), 0.44, [(r"^e$", "j"), (r"^f$", "k")]),
+        ("s4a", (315, 970, 650, 1102), (312, 768), 0.44, []),
+        ("fig4", (485, 372, 595, 546), (514, 694), 0.70, [(r"^g$", "l")]),
     ]),
     "S4B": ("Supplementary Figure 4B · Subtype, programme structure and within-patient changes", [
         ("new:fig4_f2_pg1_im.pdf", None, (8, 20), 0.80, "a"),
@@ -60,8 +62,7 @@ PAGES = {
         ("fig5", (345, 136, 595, 236), (16, 562), 1.08, [(r"^c$", "i"), (r"^d$", "j"), (r"^e$", "k")]),
         ("s5", (293, 662, 445, 835), (12, 676), 0.91, [(r"^J\s+P4 all", "l")]),
         ("s5", (445, 682, 595, 835), (158, 694), 0.91, [(r"^K\s+P1 all", "m")]),
-        ("s5", (20, 666, 160, 835), (312, 680), 0.91, [(r"^H\s+P2 MYC", "n")]),
-        ("s5", (160, 682, 293, 835), (448, 694), 0.91, [(r"^I\s+P2 spermidine", "o")]),
+        ("fig5", (343, 8, 595, 136), (326, 694), 1.0, [(r"^b$", "n")]),
     ]),
 }
 PANELS = CLEAN / "05_figures" / "Figure_4" / "outputs" / "panels_merged"

@@ -15,7 +15,7 @@ builders in `extract_scripts/` and shown in the last section of the complete not
 | Supplementary Figure 1 | `Supplementary/Figure_S1/` | `Figure_S1_complete.ipynb` | `outputs/Figure_S1.pdf` |
 | Supplementary Figure 2 | `Supplementary/Figure_S2/` | `Figure_S2_complete.ipynb` | `outputs/Figure_S2.pdf` |
 | Supplementary Figure 3 (A–C) | `Supplementary/Figure_S3/` | `Figure_S3_complete.ipynb` | `outputs/Figure_3_S3_{A,B,C}_final.pdf` |
-| Supplementary Figure 4 (A, B) | `Supplementary/Figure_S4/` (+ `programme_support/`) | `Figure_S4_complete.ipynb`, `programme_support/Figure_S4_programmes_complete.ipynb` | `outputs/Figure_S4A.pdf`, `Figure_S4B.pdf` |
+| Supplementary Figure 4 (A–C) | `Supplementary/Figure_S4/` (+ `programme_support/`) | `Figure_S4_complete.ipynb`, `programme_support/Figure_S4_programmes_complete.ipynb` | `outputs/Figure_S4A.pdf`, `Figure_S4B.pdf`, `Figure_S4C.pdf` |
 | Supplementary Figure 5 (A–C) | `Supplementary/Figure_S5/` | `Figure_S5_complete.ipynb` | `outputs/Figure_S5A.pdf`, `Figure_S5B.pdf`, `Figure_S5C.pdf` |
 | Supplemental Tables | `Tables/` | `Tables_complete.ipynb` | — |
 

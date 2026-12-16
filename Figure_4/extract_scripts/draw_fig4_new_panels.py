@@ -7,12 +7,12 @@ b  Cell types on the H-derived UMAP (69,391 cells): standard final cell type (Si
 f2 Patient mean PG1 (interferon / antigen presentation) activity vs the TNBCtype IM correlation of each patient's
    epithelium (7 patients; Spearman). PG1 means: Figure_4/epithelial_programmes/data/derived/Figure_5_patient_H_program_means_and_z.csv;
    TNBCtype correlations: Figure_4/data/fig4_plot_data.h5 (panel_g).
-g  P4 and P1, biopsy vs surgery, cell-type-matched epithelial cells (434 and 1,681 per specimen): PG1 and the IFN nodes
+g,h P4 and P1, biopsy vs surgery, cell-type-matched epithelial cells (434 and 1,681 per specimen): PG1 and the IFN nodes
    IFI27, CD74, APOL6 (reconstructed activity, log1p, standardised across 36,963 epithelial cells), from
    Figure_4/epithelial_programmes/data/derived/Figure_5_P1_P4_matched_node_activity.csv; the matched and all-cell surgery - biopsy means are
    checked against Figure_5_P1_P4_all_cell_sensitivity.csv.
-Writes panels/fig4_b_celltype_umaps.pdf, panels/fig4_f2_pg1_im.pdf, panels/fig4_i_p4.pdf and panels/fig4_j_p1.pdf
-(+ .png); P4 and P1 are one row each (Figure 4 i and j).
+Writes panels/fig4_b_celltype_umaps.pdf, panels/fig4_f2_pg1_im.pdf, panels/fig4_g_p4.pdf and panels/fig4_h_p1.pdf
+(+ .png); P4 and P1 are one row each (Figure 4 g and h).
 """
 import importlib.util
 import json
@@ -129,8 +129,8 @@ def panel_g():
     feats = [("NG1", "PG1 program"), ("IFI27", "IFI27"), ("CD74", "CD74"), ("APOL6", "APOL6")]
     W, H = 333, 112
     checks = {}
-    for patient, note, name in (("P4", "P4 · later lung and bone metastases", "fig4_i_p4"),
-                                ("P1", "P1 · no recorded metastasis", "fig4_j_p1")):
+    for patient, note, name in (("P4", "P4 · recorded as metastatic (lung and bone)", "fig4_g_p4"),
+                                ("P1", "P1 · recorded as non-metastatic", "fig4_h_p1")):
         fig = plt.figure(figsize=(W * PT, H * PT))
         block = cells[cells.patient.eq(patient)]
         n = int(block.groupby("Site").size().min())
@@ -160,6 +160,6 @@ def panel_g():
 
 
 if __name__ == "__main__":
-    record = {"b": panel_b(), "f2": panel_f2(), "i_j": panel_g()}
+    record = {"b": panel_b(), "f2": panel_f2(), "g_h": panel_g()}
     (PANELS / "new_panels_record.json").write_text(json.dumps(record, indent=2) + "\n")
     print(json.dumps(record, indent=1)[:1500])

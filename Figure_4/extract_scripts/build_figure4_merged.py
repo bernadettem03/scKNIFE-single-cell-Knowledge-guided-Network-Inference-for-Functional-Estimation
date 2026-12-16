@@ -1,17 +1,16 @@
 #!/usr/bin/env python3
-"""Review build of the merged Figure 4 (Figures 4 + 5), A4.
+"""Build of the merged Figure 4 (Figures 4 + 5), A4.
 
-Vector crops of the approved artwork (submitted_manuscript/scKNIFE_NAR_for_prism.zip) with content outside each crop
-and the old panel letters redacted, plus the new panels from draw_fig4_new_panels.py:
+Vector crops of the approved artwork with content outside each crop and the old panel letters redacted, plus the
+new panels from draw_fig4_new_panels.py and draw_fig4_p4_schematic.py:
   a-d  sampling schematic, clinical annotations, SingleR major UMAP, Wu marker dot plot   Fig_04 a-d (one block)
-  e    CNV score on the UMAP                    Fig_04 f
-  f    TNBCtype subtype correlations             Fig_04 k
-  g    nine epithelial programmes                Fig_05 a
-  h    programme -> component -> cell type -> patient network   Fig_05 b
-  i    P4 biopsy -> surgery, matched cells: PG1, IFI27, CD74, APOL6   new (panels/fig4_i_p4.pdf)
-  j    P1, same readouts                         new (panels/fig4_j_p1.pdf)
-  k    P4 matched-cell programme-shift schematic Fig_05 i
-Run in the fig4_pymupdf environment. Writes outputs/Figure_4_merged.pdf/.png and outputs/Figure_4_merged_build.json.
+  e    TNBCtype subtype correlations             Fig_04 k
+  f    nine epithelial programmes                Fig_05 a
+  g    P4 biopsy -> surgery, matched cells: PG1, IFI27, CD74, APOL6   new (panels_merged/fig4_g_p4.pdf)
+  h    P1, same readouts                         new (panels_merged/fig4_h_p1.pdf)
+  i    P4 node-level changes, matched and all-cell estimators   new (panels_merged/fig4_i_p4_schematic.pdf)
+The CNV score UMAP and the programme network are Supplementary Figure S4A l and S4B n.
+Run in the fig4_pymupdf environment. Writes outputs/Figure_4_final.pdf/.png and outputs/Figure_4_final_build.json.
 """
 import hashlib
 import json
@@ -33,17 +32,15 @@ LETTER_PT = 10
 # (key, source, clip on source page, target top-left x, y, scale, text lines to redact inside the clip (regex))
 CROPS = [
     ("a-d", "fig4", (0, 8, 595, 372), (58, 6), 0.80, []),
-    ("e", "fig4", (322, 372, 485, 546), (4, 304), 0.82, [r"^f$", r"^k$"]),
-    ("f", "fig4", (322, 532, 595, 815), (140, 300), 0.52, [r"^k$"]),
-    ("h", "fig5", (343, 8, 595, 136), (292, 306), 1.18, [r"^b$"]),
-    ("g", "fig5", (0, 8, 352, 575), (4, 458), 0.66, [r"^a$", r"^b$", r"^c$", r"^f$"]),
-    ("k", "fig5", (352, 346, 595, 575), (304, 690), 0.64, [r"^i$"]),
+    ("e", "fig4", (322, 532, 595, 815), (4, 300), 0.52, [r"^k$"]),
+    ("f", "fig5", (0, 8, 352, 575), (4, 458), 0.66, [r"^a$", r"^b$", r"^c$", r"^f$"]),
 ]
 NEW = [  # (letter, file, target x, y, scale)
-    ("i", "fig4_i_p4.pdf", (244, 458), 1.03),
-    ("j", "fig4_j_p1.pdf", (244, 576), 1.03),
+    ("g", "fig4_g_p4.pdf", (244, 304), 1.03),
+    ("h", "fig4_h_p1.pdf", (244, 424), 1.03),
+    ("i", "fig4_i_p4_schematic.pdf", (291, 552), 0.95),
 ]
-LETTERS = {"e": (4, 304), "f": (140, 304), "h": (292, 304), "g": (4, 460), "i": (240, 458), "j": (240, 576), "k": (296, 690)}
+LETTERS = {"e": (4, 304), "f": (4, 460), "g": (240, 304), "h": (240, 424), "i": (284, 552)}
 
 
 def sha(data):

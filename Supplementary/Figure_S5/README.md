@@ -15,7 +15,7 @@ GSE123845 tables in `data/gse123845/`.
 | | n–p Myeloid L-carnitine, L-octanoylcarnitine and octanoyl-CoA UMAPs | this folder (panels C–E) |
 | 5B · PDGF spatial maps and paired trajectories (Figure 5 i–p) | a–d PDGFB activity and expression, PDGFRB activity and expression on the atlas UMAP | `../../Figure_5/cell_communication/` (panels h–k) |
 | | e–g paired Endothelial PDGFB, PVL PDGFRB, Endothelial → PVL PDGF score | `../../Figure_5/cell_communication/` (panels l–n) |
-| 5C · external paired NAC validation (GSE123845; Figures 4–5) | a All-NAC grouped T1 vs T2 metabolic signatures (FA activation, ether lipid, dATP; n=68); b TNBC grouped T1 vs T2 PG1 & markers (PG1, CD74, IFI27, APOL6, TAP1; n=23); c TNBC ΔdATP by pCR vs residual (n=23); d matched 3-timepoint TNBC PG1 trajectory (n=8) | `extract_scripts/build_s5c.py` (`data/gse123845/`) |
+| 5C · external paired NAC validation of the Figure 5 metabolic signatures (GSE123845) | a All-NAC grouped T1 vs T2 metabolic signatures (FA activation, ether lipid, dATP; n=68); b TNBC ΔdATP by pCR vs residual (n=23, exploratory) | `extract_scripts/build_s5c.py` (`data/gse123845/`) |
 
 `Figure_S5_complete.ipynb` draws this folder's panels live and shows the compiled pages in its last section.
 Upstream analysis derivations are outside this public figure package.
