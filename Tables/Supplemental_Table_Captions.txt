@@ -18,7 +18,7 @@ Supplemental Table 4. Clinical characteristics, cell composition, epithelial min
 
 Supplemental Table 5. Nine-group epithelial program analysis for Figure 4 and Supplementary Figure S4.
 
-(A) PG1–PG9 memberships of the 50 fitted factors, with selected-node counts and descriptive functional labels. (B) The 180 globally unique selected nodes, with 20 nodes per program, their source ranks and selection weights. (C) Biopsy and surgery cell counts, mean activity (global z-score units) and surgery-minus-biopsy changes for the matched and all-cell P4 and P1 comparisons of the nodes and programs in Figure 4g–i; COL6A2 is reported as the surgery-minus-biopsy change. The two estimators summarize different sampled populations. Activities are model-inferred scores, and biopsy and surgery contain different sampled cells. Patients are identified by public pseudonyms P1–P7.
+(A) PG1–PG9 memberships of the 50 fitted factors, with selected-node counts and descriptive functional labels. (B) The 180 globally unique selected nodes, with 20 nodes per program, their source ranks and selection weights. (C) Biopsy and surgery cell counts, mean activity (global z-score units) and surgery-minus-biopsy changes for the matched and all-cell P4 and P1 comparisons of the nodes and programs in Figure 4g–i. The two estimators summarize different sampled populations. Activities are model-inferred scores, and biopsy and surgery contain different sampled cells. Patients are identified by public pseudonyms P1–P7.
 
 Supplemental Table 6. Metabolic pathway enrichment and cell-level screens for Figure 5 and Supplementary Figure S5.
 

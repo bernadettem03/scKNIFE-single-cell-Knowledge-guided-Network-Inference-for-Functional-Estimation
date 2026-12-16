@@ -29,6 +29,6 @@ Supplemental Tables 1–7: four Excel workbooks and 19 tab-separated tables. Plo
 | 6C | `Supplemental_Table_6C.tsv` | Focused carnitine node tests (60) | Figure 5g; Figure S5A |
 | 7A | `Supplemental_Table_7A.tsv` | PDGF ligand–receptor contributions | Figure 5m–p |
 | 7B | `Supplemental_Table_7B.tsv` | Paired PDGF values, seven patients | Figure S5B |
-| 7C | `Supplemental_Table_7C.tsv` | Longitudinal screen of 2,080 major communication connections | Figure 5; Figure S5B |
+| 7C | `Supplemental_Table_7C.tsv` | Longitudinal screen of 2,080 major communication connections | Results text (Figure 5 section) |
 
 Captions: `Supplemental_Table_Captions.txt` (same text as the workbook Captions sheets). `Tables_complete.ipynb` checks every table against the figure data.
