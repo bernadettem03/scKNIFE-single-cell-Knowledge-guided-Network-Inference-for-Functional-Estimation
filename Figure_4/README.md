@@ -11,7 +11,7 @@ crops, source checksums and letters.
 | e | TNBCtype subtype correlations | this folder (atlas panel k) |
 | f | nine epithelial programmes | `epithelial_programmes/` (panel a) |
 | g, h | P4 and P1, biopsy → surgery, matched epithelial cells: PG1, IFI27, CD74, APOL6 | `extract_scripts/draw_fig4_new_panels.py` |
-| i | P4 node-level changes in matched cells (PG1: TAP1, CD74, IFI27, APOL6; PG8: COL6A1, COL6A2, NFKB2) with all-cell values | `extract_scripts/draw_fig4_p4_schematic.py` |
+| i | P4 PG1 node-level changes in matched cells (TAP1, CD74, IFI27, APOL6) with all-cell values | `extract_scripts/draw_fig4_p4_schematic.py` |
 
 The remaining atlas and programme panels, the CNV score UMAP and the programme network appear in Supplementary Figure 4A and 4B,
 and the external bulk validation of PG1 in Supplementary Figure 4C (`../Supplementary/Figure_S4/README.md`).
