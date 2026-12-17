@@ -1,9 +1,11 @@
-method,dataset,seconds
-bgNMF,Bassez c1,5184.97
-bgNMF,Bassez c2,7662.84
-Spectra,Bassez c1,44970.52
-Spectra,Bassez c2,47312.88
-ExpiMap,Bassez c1,52989.46
-ExpiMap,Bassez c2,55620.43
-Slalom,Bassez c1,26357.98
-Slalom,Bassez c2,41150.61
+method,dataset,seconds,device
+bgNMF,Bassez c1,237.24,CPU 16 threads
+bgNMF,Bassez c2,279.30,CPU 16 threads
+Spectra GPU,Bassez c1,752.36,GPU
+Spectra GPU,Bassez c2,846.94,GPU
+Spectra,Bassez c1,44970.52,CPU 16 threads
+Spectra,Bassez c2,47312.88,CPU 16 threads
+ExpiMap,Bassez c1,52989.46,GPU
+ExpiMap,Bassez c2,55620.43,GPU
+Slalom,Bassez c1,26357.98,CPU 16 threads
+Slalom,Bassez c2,41150.61,CPU 16 threads
